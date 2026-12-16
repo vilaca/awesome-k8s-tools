@@ -61,7 +61,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 14 - [Portainer](https://github.com/portainer/portainer) [⭐️](https://github.com/portainer/portainer/stargazers) 38.9K [🚀](https://github.com/portainer/portainer/network/members) 2.9K [💥](https://github.com/portainer/portainer/issues) 786 🪪  zlib License
 *Making Docker and Kubernetes management easy.*
 
-### 15 - [Istio](https://github.com/istio/istio) [⭐️](https://github.com/istio/istio/stargazers) 38.5K [🚀](https://github.com/istio/istio/network/members) 8.4K [💥](https://github.com/istio/istio/issues) 490 🪪  Apache License 2.0
+### 15 - [Istio](https://github.com/istio/istio) [⭐️](https://github.com/istio/istio/stargazers) 38.5K [🚀](https://github.com/istio/istio/network/members) 8.4K [💥](https://github.com/istio/istio/issues) 489 🪪  Apache License 2.0
 *Connect, secure, control, and observe services.*
 
 ### 16 - [K9s](https://github.com/derailed/k9s) [⭐️](https://github.com/derailed/k9s/stargazers) 35.2K [🚀](https://github.com/derailed/k9s/network/members) 2.4K [💥](https://github.com/derailed/k9s/issues) 152 🪪  Apache License 2.0
@@ -70,7 +70,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 17 - [K3s](https://github.com/k3s-io/k3s) [⭐️](https://github.com/k3s-io/k3s/stargazers) 34.7K [🚀](https://github.com/k3s-io/k3s/network/members) 2.8K [💥](https://github.com/k3s-io/k3s/issues) 108 🪪  Apache License 2.0
 *Lightweight Kubernetes*
 
-### 18 - [Infisical](https://github.com/Infisical/infisical) [⭐️](https://github.com/Infisical/infisical/stargazers) 34.1K [🚀](https://github.com/Infisical/infisical/network/members) 2.8K [💥](https://github.com/Infisical/infisical/issues) 946 🪪  Other
+### 18 - [Infisical](https://github.com/Infisical/infisical) [⭐️](https://github.com/Infisical/infisical/stargazers) 34.1K [🚀](https://github.com/Infisical/infisical/network/members) 2.8K [💥](https://github.com/Infisical/infisical/issues) 945 🪪  Other
 *Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.*
 
 ### 19 - [Nacos](https://github.com/alibaba/nacos) [⭐️](https://github.com/alibaba/nacos/stargazers) 33.5K [🚀](https://github.com/alibaba/nacos/network/members) 13.2K [💥](https://github.com/alibaba/nacos/issues) 214 🪪  Apache License 2.0
@@ -1693,13 +1693,16 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 558 - [Crossplane-doctor](https://github.com/efekaya-devops/crossplane-doctor) [⭐️](https://github.com/efekaya-devops/crossplane-doctor/stargazers) 0 [🚀](https://github.com/efekaya-devops/crossplane-doctor/network/members) 0 [💥](https://github.com/efekaya-devops/crossplane-doctor/issues) 0 🪪  Apache License 2.0
 *Find, explain and safely unstick Crossplane managed resources stuck on creating or deleting. Also lints compositions for external-name problems. kubectl plugin.*
 
-### 559 - [Exitradar](https://github.com/hamarshehmhmd/exitradar) [⭐️](https://github.com/hamarshehmhmd/exitradar/stargazers) 0 [🚀](https://github.com/hamarshehmhmd/exitradar/network/members) 0 [💥](https://github.com/hamarshehmhmd/exitradar/issues) 0 🪪  GNU Affero General Public License v3.0
+### 559 - [Proxy-converter](https://github.com/ZerologCH/proxy-converter) [⭐️](https://github.com/ZerologCH/proxy-converter/stargazers) 0 [🚀](https://github.com/ZerologCH/proxy-converter/network/members) 0 [💥](https://github.com/ZerologCH/proxy-converter/issues) 0 🪪  MIT License
+*Local-first Rust/WebAssembly reverse proxy and ingress configuration converter (NGINX, HAProxy, Caddy, Apache, Traefik, Kubernetes Ingress to Gateway API) with security-loss detection.*
+
+### 560 - [Exitradar](https://github.com/hamarshehmhmd/exitradar) [⭐️](https://github.com/hamarshehmhmd/exitradar/stargazers) 0 [🚀](https://github.com/hamarshehmhmd/exitradar/network/members) 0 [💥](https://github.com/hamarshehmhmd/exitradar/issues) 0 🪪  GNU Affero General Public License v3.0
 *Find the dependencies whose upstream was archived, deprecated, relicensed, acquired or shut down: Deno, Val Town, Bitnami, LocalStack, MinIO, ingress-nginx and the long tail. File:line, deadline, what to move to. CLI + GitHub Action.*
 
-### 560 - [Confroll](https://github.com/hamarshehmhmd/confroll) [⭐️](https://github.com/hamarshehmhmd/confroll/stargazers) 0 [🚀](https://github.com/hamarshehmhmd/confroll/network/members) 0 [💥](https://github.com/hamarshehmhmd/confroll/issues) 0 🪪  GNU Affero General Public License v3.0
+### 561 - [Confroll](https://github.com/hamarshehmhmd/confroll) [⭐️](https://github.com/hamarshehmhmd/confroll/stargazers) 0 [🚀](https://github.com/hamarshehmhmd/confroll/network/members) 0 [💥](https://github.com/hamarshehmhmd/confroll/issues) 0 🪪  GNU Affero General Public License v3.0
 *Your ConfigMap changed, your pods didn't. Find Kubernetes workloads that won't pick up ConfigMap/Secret edits, plan what a config PR really rolls out, stamp config hashes, list stale pods.*
 
-### 561 - [Portal](https://github.com/vilaca/portal) [⭐️](https://github.com/vilaca/portal/stargazers) 0 [🚀](https://github.com/vilaca/portal/network/members) 0 [💥](https://github.com/vilaca/portal/issues) 0 🪪  Apache License 2.0
+### 562 - [Portal](https://github.com/vilaca/portal) [⭐️](https://github.com/vilaca/portal/stargazers) 0 [🚀](https://github.com/vilaca/portal/network/members) 0 [💥](https://github.com/vilaca/portal/issues) 0 🪪  Apache License 2.0
 *Kubernetes admission webhook, audit loop, and NetworkPolicy analyser. Rules are boolean expressions (expr-lang/expr) — no DSL.*
 
 ## Contributing

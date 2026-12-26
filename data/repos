@@ -300,6 +300,7 @@ https://github.com/kubernetes-sigs/cluster-api
 https://github.com/kubernetes-sigs/descheduler
 https://github.com/kubernetes-sigs/headlamp/
 https://github.com/kubernetes-sigs/image-builder
+https://github.com/kubernetes-sigs/karpenter
 https://github.com/kubernetes-sigs/kind
 https://github.com/kubernetes-sigs/krew
 https://github.com/kubernetes-sigs/kubebuilder

@@ -152,7 +152,6 @@ https://github.com/FairwindsOps/polaris
 https://github.com/falcosecurity/falco
 https://github.com/farmotive/kpoof
 https://github.com/fbrubbo/kubectl-snapshot
-https://github.com/solidping/solidping
 https://github.com/fission/fission
 https://github.com/fluxcd/flagger
 https://github.com/fluxcd/flux2
@@ -398,13 +397,13 @@ https://github.com/open-policy-agent/conftest
 https://github.com/open-policy-agent/gatekeeper
 https://github.com/open-policy-agent/opa
 https://github.com/openbao/openbao
-https://github.com/openriti-platform/openriti
 https://github.com/openclarity/kubeclarity # 💀 Archived
 https://github.com/openebs/lvm-localpv
 https://github.com/openebs/openebs
 https://github.com/openfaas/faas
 https://github.com/openfaas/faas-netes
 https://github.com/openkruise/kruise
+https://github.com/openriti-platform/openriti
 https://github.com/openshift/hypershift
 https://github.com/openshift/rosa
 https://github.com/opentofu/opentofu
@@ -444,7 +443,6 @@ https://github.com/pulumi/kubespy
 https://github.com/pulumi/pulumi
 https://github.com/punk-security/secret-magpie
 https://github.com/pymag09/kubecui
-https://github.com/Xnett-Dev/layersmith
 https://github.com/rajatjindal/kubectl-whoami
 https://github.com/Ramilito/kubesess
 https://github.com/rancher/fleet
@@ -486,6 +484,7 @@ https://github.com/skooner-k8s/skooner
 https://github.com/skyhook-io/radar
 https://github.com/slimtoolkit/slim
 https://github.com/snowops-oss/snowopslabs
+https://github.com/solidping/solidping
 https://github.com/solo-io/gloo
 https://github.com/solo-io/squash
 https://github.com/Soluto/kamus
@@ -554,6 +553,7 @@ https://github.com/wI2L/kubectl-vpa-recommendation
 https://github.com/widnyana/kubectl-ports-rs
 https://github.com/winglang/wing
 https://github.com/xetys/hetzner-kube
+https://github.com/Xnett-Dev/layersmith
 https://github.com/yannh/kubeconform
 https://github.com/yashbhutwala/kubectl-df-pv
 https://github.com/YelpArchive/clusterman # 💀 Officially archived

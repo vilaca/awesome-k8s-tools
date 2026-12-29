@@ -19,19 +19,19 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 
 ## The List
 
-### 1 - [Kubernetes](https://github.com/kubernetes/kubernetes) [⭐️](https://github.com/kubernetes/kubernetes/stargazers) 127.9K [🚀](https://github.com/kubernetes/kubernetes/network/members) 44.6K [💥](https://github.com/kubernetes/kubernetes/issues) 3.3K 🪪  Apache License 2.0
+### 1 - [Kubernetes](https://github.com/kubernetes/kubernetes) [⭐️](https://github.com/kubernetes/kubernetes/stargazers) 128.0K [🚀](https://github.com/kubernetes/kubernetes/network/members) 44.6K [💥](https://github.com/kubernetes/kubernetes/issues) 3.3K 🪪  Apache License 2.0
 *Production-Grade Container Scheduling and Management*
 
-### 2 - [Netdata](https://github.com/netdata/netdata) [⭐️](https://github.com/netdata/netdata/stargazers) 82.0K [🚀](https://github.com/netdata/netdata/network/members) 6.8K [💥](https://github.com/netdata/netdata/issues) 487 🪪  GNU General Public License v3.0
+### 2 - [Netdata](https://github.com/netdata/netdata) [⭐️](https://github.com/netdata/netdata/stargazers) 82.0K [🚀](https://github.com/netdata/netdata/network/members) 6.8K [💥](https://github.com/netdata/netdata/issues) 488 🪪  GNU General Public License v3.0
 *Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations*
 
 ### 3 - [Grafana](https://github.com/grafana/grafana) [⭐️](https://github.com/grafana/grafana/stargazers) 78.6K [🚀](https://github.com/grafana/grafana/network/members) 15.1K [💥](https://github.com/grafana/grafana/issues) 3.1K 🪪  GNU Affero General Public License v3.0
 *The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.*
 
-### 4 - [Act](https://github.com/nektos/act) [⭐️](https://github.com/nektos/act/stargazers) 73.0K [🚀](https://github.com/nektos/act/network/members) 2.1K [💥](https://github.com/nektos/act/issues) 325 🪪  MIT License
+### 4 - [Act](https://github.com/nektos/act) [⭐️](https://github.com/nektos/act/stargazers) 73.0K [🚀](https://github.com/nektos/act/network/members) 2.1K [💥](https://github.com/nektos/act/issues) 324 🪪  MIT License
 *Run your GitHub Actions locally 🚀*
 
-### 5 - [Prometheus](https://github.com/prometheus/prometheus) [⭐️](https://github.com/prometheus/prometheus/stargazers) 68.4K [🚀](https://github.com/prometheus/prometheus/network/members) 11.2K [💥](https://github.com/prometheus/prometheus/issues) 1.3K 🪪  Apache License 2.0
+### 5 - [Prometheus](https://github.com/prometheus/prometheus) [⭐️](https://github.com/prometheus/prometheus/stargazers) 68.5K [🚀](https://github.com/prometheus/prometheus/network/members) 11.2K [💥](https://github.com/prometheus/prometheus/issues) 1.3K 🪪  Apache License 2.0
 *The Prometheus monitoring system and time series database.*
 
 ### 6 - [Traefik](https://github.com/traefik/traefik) [⭐️](https://github.com/traefik/traefik/stargazers) 66.2K [🚀](https://github.com/traefik/traefik/network/members) 6.4K [💥](https://github.com/traefik/traefik/issues) 1.1K 🪪  MIT License
@@ -43,61 +43,61 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 8 - [Minio](https://github.com/minio/minio) [⭐️](https://github.com/minio/minio/stargazers) 61.2K [🚀](https://github.com/minio/minio/network/members) 8.4K [💥](https://github.com/minio/minio/issues) 77 🪪  GNU Affero General Public License v3.0
 *MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license.*
 
-### 9 - [Dive](https://github.com/wagoodman/dive) [⭐️](https://github.com/wagoodman/dive/stargazers) 54.8K [🚀](https://github.com/wagoodman/dive/network/members) 2.0K [💥](https://github.com/wagoodman/dive/issues) 171 🪪  MIT License
+### 9 - [Dive](https://github.com/wagoodman/dive) [⭐️](https://github.com/wagoodman/dive/stargazers) 54.8K [🚀](https://github.com/wagoodman/dive/network/members) 2.0K [💥](https://github.com/wagoodman/dive/issues) 174 🪪  MIT License
 *A tool for exploring each layer in a docker image*
 
 ### 10 - [Lazydocker](https://github.com/jesseduffield/lazydocker) [⭐️](https://github.com/jesseduffield/lazydocker/stargazers) 53.6K [🚀](https://github.com/jesseduffield/lazydocker/network/members) 1.8K [💥](https://github.com/jesseduffield/lazydocker/issues) 334 🪪  MIT License
 *The lazier way to manage everything docker*
 
-### 11 - [Etcd](https://github.com/etcd-io/etcd) [⭐️](https://github.com/etcd-io/etcd/stargazers) 52.8K [🚀](https://github.com/etcd-io/etcd/network/members) 10.7K [💥](https://github.com/etcd-io/etcd/issues) 667 🪪  Apache License 2.0
+### 11 - [Etcd](https://github.com/etcd-io/etcd) [⭐️](https://github.com/etcd-io/etcd/stargazers) 52.9K [🚀](https://github.com/etcd-io/etcd/network/members) 10.7K [💥](https://github.com/etcd-io/etcd/issues) 677 🪪  Apache License 2.0
 *Distributed reliable key-value store for the most critical data of a distributed system*
 
-### 12 - [Trivy](https://github.com/aquasecurity/trivy) [⭐️](https://github.com/aquasecurity/trivy/stargazers) 41.4K [🚀](https://github.com/aquasecurity/trivy/network/members) 1.1K [💥](https://github.com/aquasecurity/trivy/issues) 412 🪪  Apache License 2.0
+### 12 - [Trivy](https://github.com/aquasecurity/trivy) [⭐️](https://github.com/aquasecurity/trivy/stargazers) 41.4K [🚀](https://github.com/aquasecurity/trivy/network/members) 1.1K [💥](https://github.com/aquasecurity/trivy/issues) 418 🪪  Apache License 2.0
 *Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more*
 
-### 13 - [Compose](https://github.com/docker/compose) [⭐️](https://github.com/docker/compose/stargazers) 39.5K [🚀](https://github.com/docker/compose/network/members) 5.9K [💥](https://github.com/docker/compose/issues) 94 🪪  Apache License 2.0
+### 13 - [Compose](https://github.com/docker/compose) [⭐️](https://github.com/docker/compose/stargazers) 39.6K [🚀](https://github.com/docker/compose/network/members) 5.9K [💥](https://github.com/docker/compose/issues) 101 🪪  Apache License 2.0
 *Define and run multi-container applications with Docker*
 
 ### 14 - [Portainer](https://github.com/portainer/portainer) [⭐️](https://github.com/portainer/portainer/stargazers) 39.0K [🚀](https://github.com/portainer/portainer/network/members) 2.9K [💥](https://github.com/portainer/portainer/issues) 793 🪪  zlib License
 *Making Docker and Kubernetes management easy.*
 
-### 15 - [Istio](https://github.com/istio/istio) [⭐️](https://github.com/istio/istio/stargazers) 38.6K [🚀](https://github.com/istio/istio/network/members) 8.5K [💥](https://github.com/istio/istio/issues) 519 🪪  Apache License 2.0
+### 15 - [Istio](https://github.com/istio/istio) [⭐️](https://github.com/istio/istio/stargazers) 38.6K [🚀](https://github.com/istio/istio/network/members) 8.5K [💥](https://github.com/istio/istio/issues) 518 🪪  Apache License 2.0
 *Connect, secure, control, and observe services.*
 
-### 16 - [K9s](https://github.com/derailed/k9s) [⭐️](https://github.com/derailed/k9s/stargazers) 35.3K [🚀](https://github.com/derailed/k9s/network/members) 2.4K [💥](https://github.com/derailed/k9s/issues) 178 🪪  Apache License 2.0
+### 16 - [K9s](https://github.com/derailed/k9s) [⭐️](https://github.com/derailed/k9s/stargazers) 35.3K [🚀](https://github.com/derailed/k9s/network/members) 2.4K [💥](https://github.com/derailed/k9s/issues) 177 🪪  Apache License 2.0
 *🐶 Kubernetes CLI To Manage Your Clusters In Style!*
 
-### 17 - [K3s](https://github.com/k3s-io/k3s) [⭐️](https://github.com/k3s-io/k3s/stargazers) 34.8K [🚀](https://github.com/k3s-io/k3s/network/members) 2.8K [💥](https://github.com/k3s-io/k3s/issues) 123 🪪  Apache License 2.0
+### 17 - [K3s](https://github.com/k3s-io/k3s) [⭐️](https://github.com/k3s-io/k3s/stargazers) 34.8K [🚀](https://github.com/k3s-io/k3s/network/members) 2.8K [💥](https://github.com/k3s-io/k3s/issues) 124 🪪  Apache License 2.0
 *Lightweight Kubernetes*
 
-### 18 - [Infisical](https://github.com/Infisical/infisical) [⭐️](https://github.com/Infisical/infisical/stargazers) 34.5K [🚀](https://github.com/Infisical/infisical/network/members) 2.7K [💥](https://github.com/Infisical/infisical/issues) 977 🪪  Other
+### 18 - [Infisical](https://github.com/Infisical/infisical) [⭐️](https://github.com/Infisical/infisical/stargazers) 34.5K [🚀](https://github.com/Infisical/infisical/network/members) 2.7K [💥](https://github.com/Infisical/infisical/issues) 919 🪪  Other
 *Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.*
 
 ### 19 - [Podman](https://github.com/podman-container-tools/podman) [⭐️](https://github.com/podman-container-tools/podman/stargazers) 33.6K [🚀](https://github.com/podman-container-tools/podman/network/members) 3.5K [💥](https://github.com/podman-container-tools/podman/issues) 1.0K 🪪  Apache License 2.0
 *Podman: A tool for managing OCI containers and pods.*
 
-### 20 - [Nacos](https://github.com/alibaba/nacos) [⭐️](https://github.com/alibaba/nacos/stargazers) 33.6K [🚀](https://github.com/alibaba/nacos/network/members) 13.2K [💥](https://github.com/alibaba/nacos/issues) 230 🪪  Apache License 2.0
+### 20 - [Nacos](https://github.com/alibaba/nacos) [⭐️](https://github.com/alibaba/nacos/stargazers) 33.6K [🚀](https://github.com/alibaba/nacos/network/members) 13.2K [💥](https://github.com/alibaba/nacos/issues) 223 🪪  Apache License 2.0
 *an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.*
 
-### 21 - [K6](https://github.com/grafana/k6) [⭐️](https://github.com/grafana/k6/stargazers) 32.6K [🚀](https://github.com/grafana/k6/network/members) 1.7K [💥](https://github.com/grafana/k6/issues) 758 🪪  GNU Affero General Public License v3.0
+### 21 - [K6](https://github.com/grafana/k6) [⭐️](https://github.com/grafana/k6/stargazers) 32.6K [🚀](https://github.com/grafana/k6/network/members) 1.7K [💥](https://github.com/grafana/k6/issues) 752 🪪  GNU Affero General Public License v3.0
 *A modern load testing tool, using Go and JavaScript*
 
-### 22 - [Minikube](https://github.com/kubernetes/minikube) [⭐️](https://github.com/kubernetes/minikube/stargazers) 32.3K [🚀](https://github.com/kubernetes/minikube/network/members) 5.4K [💥](https://github.com/kubernetes/minikube/issues) 691 🪪  Apache License 2.0
+### 22 - [Minikube](https://github.com/kubernetes/minikube) [⭐️](https://github.com/kubernetes/minikube/stargazers) 32.3K [🚀](https://github.com/kubernetes/minikube/network/members) 5.4K [💥](https://github.com/kubernetes/minikube/issues) 696 🪪  Apache License 2.0
 *Run Kubernetes locally*
 
-### 23 - [Dokku](https://github.com/dokku/dokku) [⭐️](https://github.com/dokku/dokku/stargazers) 32.2K [🚀](https://github.com/dokku/dokku/network/members) 2.1K [💥](https://github.com/dokku/dokku/issues) 39 🪪  MIT License
+### 23 - [Dokku](https://github.com/dokku/dokku) [⭐️](https://github.com/dokku/dokku/stargazers) 32.2K [🚀](https://github.com/dokku/dokku/network/members) 2.1K [💥](https://github.com/dokku/dokku/issues) 41 🪪  MIT License
 *A docker-powered PaaS that helps you build and manage the lifecycle of applications*
 
-### 24 - [Colima](https://github.com/abiosoft/colima) [⭐️](https://github.com/abiosoft/colima/stargazers) 32.1K [🚀](https://github.com/abiosoft/colima/network/members) 674 [💥](https://github.com/abiosoft/colima/issues) 435 🪪  MIT License
+### 24 - [Colima](https://github.com/abiosoft/colima) [⭐️](https://github.com/abiosoft/colima/stargazers) 32.1K [🚀](https://github.com/abiosoft/colima/network/members) 674 [💥](https://github.com/abiosoft/colima/issues) 437 🪪  MIT License
 *Container runtimes on macOS (and Linux) with minimal setup*
 
-### 25 - [Opentofu](https://github.com/opentofu/opentofu) [⭐️](https://github.com/opentofu/opentofu/stargazers) 31.3K [🚀](https://github.com/opentofu/opentofu/network/members) 1.4K [💥](https://github.com/opentofu/opentofu/issues) 398 🪪  Mozilla Public License 2.0
+### 25 - [Opentofu](https://github.com/opentofu/opentofu) [⭐️](https://github.com/opentofu/opentofu/stargazers) 31.3K [🚀](https://github.com/opentofu/opentofu/network/members) 1.4K [💥](https://github.com/opentofu/opentofu/issues) 396 🪪  Mozilla Public License 2.0
 *OpenTofu lets you declaratively manage your cloud infrastructure.*
 
-### 26 - [Helm](https://github.com/helm/helm) [⭐️](https://github.com/helm/helm/stargazers) 30.8K [🚀](https://github.com/helm/helm/network/members) 8.0K [💥](https://github.com/helm/helm/issues) 614 🪪  Apache License 2.0
+### 26 - [Helm](https://github.com/helm/helm) [⭐️](https://github.com/helm/helm/stargazers) 30.8K [🚀](https://github.com/helm/helm/network/members) 8.0K [💥](https://github.com/helm/helm/issues) 622 🪪  Apache License 2.0
 *The Kubernetes Package Manager*
 
-### 27 - [Trufflehog](https://github.com/trufflesecurity/trufflehog) [⭐️](https://github.com/trufflesecurity/trufflehog/stargazers) 30.3K [🚀](https://github.com/trufflesecurity/trufflehog/network/members) 2.9K [💥](https://github.com/trufflesecurity/trufflehog/issues) 707 🪪  GNU Affero General Public License v3.0
+### 27 - [Trufflehog](https://github.com/trufflesecurity/trufflehog) [⭐️](https://github.com/trufflesecurity/trufflehog/stargazers) 30.4K [🚀](https://github.com/trufflesecurity/trufflehog/network/members) 2.9K [💥](https://github.com/trufflesecurity/trufflehog/issues) 713 🪪  GNU Affero General Public License v3.0
 *Find, verify, and analyze leaked credentials*
 
 ### 28 - [Harbor](https://github.com/goharbor/harbor) [⭐️](https://github.com/goharbor/harbor/stargazers) 30.2K [🚀](https://github.com/goharbor/harbor/network/members) 5.5K [💥](https://github.com/goharbor/harbor/issues) 1.1K 🪪  Apache License 2.0
@@ -115,10 +115,10 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 32 - [Rancher](https://github.com/rancher/rancher) [⭐️](https://github.com/rancher/rancher/stargazers) 26.5K [🚀](https://github.com/rancher/rancher/network/members) 3.2K [💥](https://github.com/rancher/rancher/issues) 3.4K 🪪  Apache License 2.0
 *Complete container management platform*
 
-### 33 - [Faas](https://github.com/openfaas/faas) [⭐️](https://github.com/openfaas/faas/stargazers) 26.2K [🚀](https://github.com/openfaas/faas/network/members) 1.9K [💥](https://github.com/openfaas/faas/issues) 31 🪪  Other
+### 33 - [Faas](https://github.com/openfaas/faas) [⭐️](https://github.com/openfaas/faas/stargazers) 26.2K [🚀](https://github.com/openfaas/faas/network/members) 1.9K [💥](https://github.com/openfaas/faas/issues) 32 🪪  Other
 *OpenFaaS - Serverless Functions Made Simple*
 
-### 34 - [Dapr](https://github.com/dapr/dapr) [⭐️](https://github.com/dapr/dapr/stargazers) 26.2K [🚀](https://github.com/dapr/dapr/network/members) 2.2K [💥](https://github.com/dapr/dapr/issues) 524 🪪  Apache License 2.0
+### 34 - [Dapr](https://github.com/dapr/dapr) [⭐️](https://github.com/dapr/dapr/stargazers) 26.2K [🚀](https://github.com/dapr/dapr/network/members) 2.2K [💥](https://github.com/dapr/dapr/issues) 520 🪪  Apache License 2.0
 *Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted.*
 
 ### 35 - [Cilium](https://github.com/cilium/cilium) [⭐️](https://github.com/cilium/cilium/stargazers) 26.0K [🚀](https://github.com/cilium/cilium/network/members) 4.3K [💥](https://github.com/cilium/cilium/issues) 1.1K 🪪  Apache License 2.0
@@ -127,25 +127,25 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 36 - [Pulumi](https://github.com/pulumi/pulumi) [⭐️](https://github.com/pulumi/pulumi/stargazers) 26.0K [🚀](https://github.com/pulumi/pulumi/network/members) 1.5K [💥](https://github.com/pulumi/pulumi/issues) 2.5K 🪪  Apache License 2.0
 *Pulumi - Infrastructure as Code in any programming language 🚀*
 
-### 37 - [Dockge](https://github.com/louislam/dockge) [⭐️](https://github.com/louislam/dockge/stargazers) 25.0K [🚀](https://github.com/louislam/dockge/network/members) 884 [💥](https://github.com/louislam/dockge/issues) 179 🪪  MIT License
+### 37 - [Dockge](https://github.com/louislam/dockge) [⭐️](https://github.com/louislam/dockge/stargazers) 25.0K [🚀](https://github.com/louislam/dockge/network/members) 885 [💥](https://github.com/louislam/dockge/issues) 181 🪪  MIT License
 *A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager*
 
 ### 38 - [Argo-cd](https://github.com/argoproj/argo-cd) [⭐️](https://github.com/argoproj/argo-cd/stargazers) 24.9K [🚀](https://github.com/argoproj/argo-cd/network/members) 8.1K [💥](https://github.com/argoproj/argo-cd/issues) 4.5K 🪪  Apache License 2.0
 *Declarative Continuous Deployment for Kubernetes*
 
-### 39 - [Sops](https://github.com/getsops/sops) [⭐️](https://github.com/getsops/sops/stargazers) 24.1K [🚀](https://github.com/getsops/sops/network/members) 1.1K [💥](https://github.com/getsops/sops/issues) 479 🪪  Mozilla Public License 2.0
+### 39 - [Sops](https://github.com/getsops/sops) [⭐️](https://github.com/getsops/sops/stargazers) 24.1K [🚀](https://github.com/getsops/sops/network/members) 1.1K [💥](https://github.com/getsops/sops/issues) 472 🪪  Mozilla Public License 2.0
 *Simple and flexible tool for managing secrets*
 
-### 40 - [Jaeger](https://github.com/jaegertracing/jaeger) [⭐️](https://github.com/jaegertracing/jaeger/stargazers) 23.5K [🚀](https://github.com/jaegertracing/jaeger/network/members) 3.4K [💥](https://github.com/jaegertracing/jaeger/issues) 634 🪪  Apache License 2.0
+### 40 - [Jaeger](https://github.com/jaegertracing/jaeger) [⭐️](https://github.com/jaegertracing/jaeger/stargazers) 23.5K [🚀](https://github.com/jaegertracing/jaeger/network/members) 3.4K [💥](https://github.com/jaegertracing/jaeger/issues) 621 🪪  Apache License 2.0
 *CNCF Jaeger, a Distributed Tracing Platform*
 
-### 41 - [Slim](https://github.com/slimtoolkit/slim) [⭐️](https://github.com/slimtoolkit/slim/stargazers) 23.5K [🚀](https://github.com/slimtoolkit/slim/network/members) 855 [💥](https://github.com/slimtoolkit/slim/issues) 213 🪪  Apache License 2.0
+### 41 - [Slim](https://github.com/slimtoolkit/slim) [⭐️](https://github.com/slimtoolkit/slim/stargazers) 23.5K [🚀](https://github.com/slimtoolkit/slim/network/members) 854 [💥](https://github.com/slimtoolkit/slim/issues) 213 🪪  Apache License 2.0
 *Slim(toolkit): Don't change anything in your container image and minify it by up to 30x (and for compiled languages even more) making it secure too! (free and open source)*
 
 ### 42 - [Lens](https://github.com/lensapp/lens) [⭐️](https://github.com/lensapp/lens/stargazers) 23.2K [🚀](https://github.com/lensapp/lens/network/members) 1.4K [💥](https://github.com/lensapp/lens/issues) 1.1K 🪪  MIT License 💀 Closed source (use freelensapp/freelens)
 *Lens - The way the world runs Kubernetes*
 
-### 43 - [Containerd](https://github.com/containerd/containerd) [⭐️](https://github.com/containerd/containerd/stargazers) 21.6K [🚀](https://github.com/containerd/containerd/network/members) 4.3K [💥](https://github.com/containerd/containerd/issues) 591 🪪  Apache License 2.0
+### 43 - [Containerd](https://github.com/containerd/containerd) [⭐️](https://github.com/containerd/containerd/stargazers) 21.6K [🚀](https://github.com/containerd/containerd/network/members) 4.3K [💥](https://github.com/containerd/containerd/issues) 594 🪪  Apache License 2.0
 *An open and reliable container runtime*
 
 ### 44 - [Vitess](https://github.com/vitessio/vitess) [⭐️](https://github.com/vitessio/vitess/stargazers) 21.4K [🚀](https://github.com/vitessio/vitess/network/members) 2.4K [💥](https://github.com/vitessio/vitess/issues) 1.4K 🪪  Apache License 2.0
@@ -154,7 +154,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 45 - [Teleport](https://github.com/gravitational/teleport) [⭐️](https://github.com/gravitational/teleport/stargazers) 21.2K [🚀](https://github.com/gravitational/teleport/network/members) 2.2K [💥](https://github.com/gravitational/teleport/issues) 3.2K 🪪  GNU Affero General Public License v3.0
 *The easiest, and most secure way to access and protect all of your infrastructure.*
 
-### 46 - [Keploy](https://github.com/keploy/keploy) [⭐️](https://github.com/keploy/keploy/stargazers) 20.4K [🚀](https://github.com/keploy/keploy/network/members) 2.5K [💥](https://github.com/keploy/keploy/issues) 983 🪪  Apache License 2.0
+### 46 - [Keploy](https://github.com/keploy/keploy) [⭐️](https://github.com/keploy/keploy/stargazers) 20.5K [🚀](https://github.com/keploy/keploy/network/members) 2.5K [💥](https://github.com/keploy/keploy/issues) 984 🪪  Apache License 2.0
 *Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing.*
 
 ### 47 - [Gvisor](https://github.com/gvisor/gvisor) [⭐️](https://github.com/gvisor/gvisor/stargazers) 20.4K [🚀](https://github.com/gvisor/gvisor/network/members) 2.1K [💥](https://github.com/gvisor/gvisor/issues) 1.4K 🪪  Apache License 2.0
@@ -169,16 +169,16 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 50 - [Ingress-nginx](https://github.com/kubernetes/ingress-nginx) [⭐️](https://github.com/kubernetes/ingress-nginx/stargazers) 19.4K [🚀](https://github.com/kubernetes/ingress-nginx/network/members) 8.5K [💥](https://github.com/kubernetes/ingress-nginx/issues) 348 🪪  Apache License 2.0
 *Ingress NGINX Controller for Kubernetes*
 
-### 51 - [Kubespray](https://github.com/kubernetes-sigs/kubespray) [⭐️](https://github.com/kubernetes-sigs/kubespray/stargazers) 18.9K [🚀](https://github.com/kubernetes-sigs/kubespray/network/members) 6.9K [💥](https://github.com/kubernetes-sigs/kubespray/issues) 195 🪪  Apache License 2.0
+### 51 - [Kubespray](https://github.com/kubernetes-sigs/kubespray) [⭐️](https://github.com/kubernetes-sigs/kubespray/stargazers) 18.9K [🚀](https://github.com/kubernetes-sigs/kubespray/network/members) 6.9K [💥](https://github.com/kubernetes-sigs/kubespray/issues) 201 🪪  Apache License 2.0
 *Deploy a Production Ready Kubernetes Cluster*
 
-### 52 - [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) [⭐️](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers) 18.4K [🚀](https://github.com/VictoriaMetrics/VictoriaMetrics/network/members) 1.8K [💥](https://github.com/VictoriaMetrics/VictoriaMetrics/issues) 854 🪪  Apache License 2.0
+### 52 - [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) [⭐️](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers) 18.4K [🚀](https://github.com/VictoriaMetrics/VictoriaMetrics/network/members) 1.8K [💥](https://github.com/VictoriaMetrics/VictoriaMetrics/issues) 857 🪪  Apache License 2.0
 *VictoriaMetrics: fast, cost-effective monitoring solution and time series database*
 
-### 53 - [Coder](https://github.com/coder/coder) [⭐️](https://github.com/coder/coder/stargazers) 17.7K [🚀](https://github.com/coder/coder/network/members) 1.7K [💥](https://github.com/coder/coder/issues) 755 🪪  GNU Affero General Public License v3.0
+### 53 - [Coder](https://github.com/coder/coder) [⭐️](https://github.com/coder/coder/stargazers) 17.7K [🚀](https://github.com/coder/coder/network/members) 1.7K [💥](https://github.com/coder/coder/issues) 766 🪪  GNU Affero General Public License v3.0
 *Secure environments for developers and their agents*
 
-### 54 - [Apisix](https://github.com/apache/apisix) [⭐️](https://github.com/apache/apisix/stargazers) 17.4K [🚀](https://github.com/apache/apisix/network/members) 3.0K [💥](https://github.com/apache/apisix/issues) 323 🪪  Apache License 2.0
+### 54 - [Apisix](https://github.com/apache/apisix) [⭐️](https://github.com/apache/apisix/stargazers) 17.4K [🚀](https://github.com/apache/apisix/network/members) 3.0K [💥](https://github.com/apache/apisix/issues) 328 🪪  Apache License 2.0
 *The Cloud-Native API Gateway and AI Gateway*
 
 ### 55 - [Argo-workflows](https://github.com/argoproj/argo-workflows) [⭐️](https://github.com/argoproj/argo-workflows/stargazers) 17.1K [🚀](https://github.com/argoproj/argo-workflows/network/members) 3.7K [💥](https://github.com/argoproj/argo-workflows/issues) 1.4K 🪪  Apache License 2.0
@@ -196,19 +196,19 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 59 - [Skaffold](https://github.com/GoogleContainerTools/skaffold) [⭐️](https://github.com/GoogleContainerTools/skaffold/stargazers) 15.9K [🚀](https://github.com/GoogleContainerTools/skaffold/network/members) 1.7K [💥](https://github.com/GoogleContainerTools/skaffold/issues) 937 🪪  Apache License 2.0
 *Easy and Repeatable Kubernetes Development*
 
-### 60 - [Packer](https://github.com/hashicorp/packer) [⭐️](https://github.com/hashicorp/packer/stargazers) 15.8K [🚀](https://github.com/hashicorp/packer/network/members) 3.3K [💥](https://github.com/hashicorp/packer/issues) 326 🪪  Other
+### 60 - [Packer](https://github.com/hashicorp/packer) [⭐️](https://github.com/hashicorp/packer/stargazers) 15.8K [🚀](https://github.com/hashicorp/packer/network/members) 3.3K [💥](https://github.com/hashicorp/packer/issues) 327 🪪  Other
 *Packer is a tool for creating identical machine images for multiple platforms from a single source configuration.*
 
 ### 61 - [Kaniko](https://github.com/GoogleContainerTools/kaniko) [⭐️](https://github.com/GoogleContainerTools/kaniko/stargazers) 15.7K [🚀](https://github.com/GoogleContainerTools/kaniko/network/members) 1.5K [💥](https://github.com/GoogleContainerTools/kaniko/issues) 758 🪪  Apache License 2.0 💀 Archived
 *Build Container Images In Kubernetes*
 
-### 62 - [Kind](https://github.com/kubernetes-sigs/kind) [⭐️](https://github.com/kubernetes-sigs/kind/stargazers) 15.7K [🚀](https://github.com/kubernetes-sigs/kind/network/members) 1.8K [💥](https://github.com/kubernetes-sigs/kind/issues) 238 🪪  Apache License 2.0
+### 62 - [Kind](https://github.com/kubernetes-sigs/kind) [⭐️](https://github.com/kubernetes-sigs/kind/stargazers) 15.7K [🚀](https://github.com/kubernetes-sigs/kind/network/members) 1.8K [💥](https://github.com/kubernetes-sigs/kind/issues) 245 🪪  Apache License 2.0
 *Kubernetes IN Docker - local clusters for testing Kubernetes*
 
 ### 63 - [Dashboard](https://github.com/kubernetes-retired/dashboard) [⭐️](https://github.com/kubernetes-retired/dashboard/stargazers) 15.3K [🚀](https://github.com/kubernetes-retired/dashboard/network/members) 4.2K [💥](https://github.com/kubernetes-retired/dashboard/issues) 163 🪪  Apache License 2.0 💀 Officially archived
 *General-purpose web UI for Kubernetes clusters*
 
-### 64 - [Coredns](https://github.com/coredns/coredns) [⭐️](https://github.com/coredns/coredns/stargazers) 14.5K [🚀](https://github.com/coredns/coredns/network/members) 2.6K [💥](https://github.com/coredns/coredns/issues) 348 🪪  Apache License 2.0
+### 64 - [Coredns](https://github.com/coredns/coredns) [⭐️](https://github.com/coredns/coredns/stargazers) 14.5K [🚀](https://github.com/coredns/coredns/network/members) 2.6K [💥](https://github.com/coredns/coredns/issues) 343 🪪  Apache License 2.0
 *CoreDNS is a DNS server that chains plugins*
 
 ### 65 - [Jib](https://github.com/GoogleContainerTools/jib) [⭐️](https://github.com/GoogleContainerTools/jib/stargazers) 14.4K [🚀](https://github.com/GoogleContainerTools/jib/network/members) 1.4K [💥](https://github.com/GoogleContainerTools/jib/issues) 263 🪪  Apache License 2.0
@@ -217,82 +217,82 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 66 - [Thanos](https://github.com/thanos-io/thanos) [⭐️](https://github.com/thanos-io/thanos/stargazers) 14.3K [🚀](https://github.com/thanos-io/thanos/network/members) 2.4K [💥](https://github.com/thanos-io/thanos/issues) 1.0K 🪪  Apache License 2.0
 *Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project.*
 
-### 67 - [Cert-manager](https://github.com/cert-manager/cert-manager) [⭐️](https://github.com/cert-manager/cert-manager/stargazers) 14.2K [🚀](https://github.com/cert-manager/cert-manager/network/members) 2.5K [💥](https://github.com/cert-manager/cert-manager/issues) 301 🪪  Apache License 2.0
+### 67 - [Cert-manager](https://github.com/cert-manager/cert-manager) [⭐️](https://github.com/cert-manager/cert-manager/stargazers) 14.2K [🚀](https://github.com/cert-manager/cert-manager/network/members) 2.5K [💥](https://github.com/cert-manager/cert-manager/issues) 306 🪪  Apache License 2.0
 *Automatically provision and manage TLS certificates in Kubernetes*
 
-### 68 - [Node_exporter](https://github.com/prometheus/node_exporter) [⭐️](https://github.com/prometheus/node_exporter/stargazers) 14.0K [🚀](https://github.com/prometheus/node_exporter/network/members) 2.7K [💥](https://github.com/prometheus/node_exporter/issues) 382 🪪  Apache License 2.0
+### 68 - [Node_exporter](https://github.com/prometheus/node_exporter) [⭐️](https://github.com/prometheus/node_exporter/stargazers) 14.0K [🚀](https://github.com/prometheus/node_exporter/network/members) 2.7K [💥](https://github.com/prometheus/node_exporter/issues) 383 🪪  Apache License 2.0
 *Exporter for machine metrics*
 
-### 69 - [Rook](https://github.com/rook/rook) [⭐️](https://github.com/rook/rook/stargazers) 13.7K [🚀](https://github.com/rook/rook/network/members) 2.9K [💥](https://github.com/rook/rook/issues) 200 🪪  Apache License 2.0
+### 69 - [Rook](https://github.com/rook/rook) [⭐️](https://github.com/rook/rook/stargazers) 13.7K [🚀](https://github.com/rook/rook/network/members) 2.9K [💥](https://github.com/rook/rook/issues) 195 🪪  Apache License 2.0
 *Storage Orchestration for Kubernetes*
 
 ### 70 - [Meshery](https://github.com/meshery/meshery) [⭐️](https://github.com/meshery/meshery/stargazers) 12.7K [🚀](https://github.com/meshery/meshery/network/members) 4.6K [💥](https://github.com/meshery/meshery/issues) 3.3K 🪪  Apache License 2.0
 *Meshery, the cloud native manager*
 
-### 71 - [Infracost](https://github.com/infracost/infracost) [⭐️](https://github.com/infracost/infracost/stargazers) 12.6K [🚀](https://github.com/infracost/infracost/network/members) 701 [💥](https://github.com/infracost/infracost/issues) 2 🪪  Apache License 2.0
-*Cloud cost intelligence for engineers, AI coding agents, and CI/CD 💰📉 Shift FinOps Left!*
-
-### 72 - [Opa](https://github.com/open-policy-agent/opa) [⭐️](https://github.com/open-policy-agent/opa/stargazers) 12.6K [🚀](https://github.com/open-policy-agent/opa/network/members) 1.8K [💥](https://github.com/open-policy-agent/opa/issues) 270 🪪  Apache License 2.0
+### 71 - [Opa](https://github.com/open-policy-agent/opa) [⭐️](https://github.com/open-policy-agent/opa/stargazers) 12.6K [🚀](https://github.com/open-policy-agent/opa/network/members) 1.8K [💥](https://github.com/open-policy-agent/opa/issues) 274 🪪  Apache License 2.0
 *Open Policy Agent (OPA) is an open source, general-purpose policy engine.*
 
-### 73 - [Hadolint](https://github.com/hadolint/hadolint) [⭐️](https://github.com/hadolint/hadolint/stargazers) 12.6K [🚀](https://github.com/hadolint/hadolint/network/members) 526 [💥](https://github.com/hadolint/hadolint/issues) 180 🪪  GNU General Public License v3.0
+### 72 - [Infracost](https://github.com/infracost/infracost) [⭐️](https://github.com/infracost/infracost/stargazers) 12.6K [🚀](https://github.com/infracost/infracost/network/members) 701 [💥](https://github.com/infracost/infracost/issues) 2 🪪  Apache License 2.0
+*Cloud cost intelligence for engineers, AI coding agents, and CI/CD 💰📉 Shift FinOps Left!*
+
+### 73 - [Hadolint](https://github.com/hadolint/hadolint) [⭐️](https://github.com/hadolint/hadolint/stargazers) 12.6K [🚀](https://github.com/hadolint/hadolint/network/members) 528 [💥](https://github.com/hadolint/hadolint/issues) 182 🪪  GNU General Public License v3.0
 *Dockerfile linter, validate inline bash, written in Haskell*
 
 ### 74 - [Crossplane](https://github.com/crossplane/crossplane) [⭐️](https://github.com/crossplane/crossplane/stargazers) 12.3K [🚀](https://github.com/crossplane/crossplane/network/members) 1.3K [💥](https://github.com/crossplane/crossplane/issues) 219 🪪  Apache License 2.0
 *The Cloud Native Control Plane*
 
-### 75 - [Kustomize](https://github.com/kubernetes-sigs/kustomize) [⭐️](https://github.com/kubernetes-sigs/kustomize/stargazers) 12.2K [🚀](https://github.com/kubernetes-sigs/kustomize/network/members) 2.4K [💥](https://github.com/kubernetes-sigs/kustomize/issues) 202 🪪  Apache License 2.0
+### 75 - [Kustomize](https://github.com/kubernetes-sigs/kustomize) [⭐️](https://github.com/kubernetes-sigs/kustomize/stargazers) 12.2K [🚀](https://github.com/kubernetes-sigs/kustomize/network/members) 2.4K [💥](https://github.com/kubernetes-sigs/kustomize/issues) 205 🪪  Apache License 2.0
 *Customization of kubernetes YAML configurations*
 
 ### 76 - [Kubeshark](https://github.com/kubeshark/kubeshark) [⭐️](https://github.com/kubeshark/kubeshark/stargazers) 12.1K [🚀](https://github.com/kubeshark/kubeshark/network/members) 561 [💥](https://github.com/kubeshark/kubeshark/issues) 144 🪪  Apache License 2.0
 *eBPF-powered network observability for Kubernetes. Indexes L4/L7 traffic with full K8s context, decrypts TLS without keys. Queryable by AI agents via MCP and humans via dashboard.*
 
-### 77 - [Kubescape](https://github.com/kubescape/kubescape) [⭐️](https://github.com/kubescape/kubescape/stargazers) 12.0K [🚀](https://github.com/kubescape/kubescape/network/members) 1.2K [💥](https://github.com/kubescape/kubescape/issues) 303 🪪  Apache License 2.0
+### 77 - [Kubescape](https://github.com/kubescape/kubescape) [⭐️](https://github.com/kubescape/kubescape/stargazers) 12.0K [🚀](https://github.com/kubescape/kubescape/network/members) 1.2K [💥](https://github.com/kubescape/kubescape/issues) 314 🪪  Apache License 2.0
 *Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and misconfiguration scanning, saving Kubernetes users and administrators precious time, effort, and resources.*
 
-### 78 - [Talos](https://github.com/siderolabs/talos) [⭐️](https://github.com/siderolabs/talos/stargazers) 11.7K [🚀](https://github.com/siderolabs/talos/network/members) 1.0K [💥](https://github.com/siderolabs/talos/issues) 321 🪪  Mozilla Public License 2.0
+### 78 - [Talos](https://github.com/siderolabs/talos) [⭐️](https://github.com/siderolabs/talos/stargazers) 11.7K [🚀](https://github.com/siderolabs/talos/network/members) 1.0K [💥](https://github.com/siderolabs/talos/issues) 326 🪪  Mozilla Public License 2.0
 *Talos Linux is a secure, immutable, minimal OS for Kubernetes, virtual machines, and containers.*
 
-### 79 - [Linkerd2](https://github.com/linkerd/linkerd2) [⭐️](https://github.com/linkerd/linkerd2/stargazers) 11.6K [🚀](https://github.com/linkerd/linkerd2/network/members) 1.4K [💥](https://github.com/linkerd/linkerd2/issues) 269 🪪  Apache License 2.0
+### 79 - [Linkerd2](https://github.com/linkerd/linkerd2) [⭐️](https://github.com/linkerd/linkerd2/stargazers) 11.6K [🚀](https://github.com/linkerd/linkerd2/network/members) 1.4K [💥](https://github.com/linkerd/linkerd2/issues) 276 🪪  Apache License 2.0
 *Ultralight, security-first service mesh for Kubernetes. Main repo for Linkerd 2.x.*
 
 ### 80 - [Skopeo](https://github.com/podman-container-tools/skopeo) [⭐️](https://github.com/podman-container-tools/skopeo/stargazers) 11.5K [🚀](https://github.com/podman-container-tools/skopeo/network/members) 964 [💥](https://github.com/podman-container-tools/skopeo/issues) 79 🪪  Apache License 2.0
 *Work with remote images registries - retrieving information, images, signing content*
 
-### 81 - [Vcluster](https://github.com/loft-sh/vcluster) [⭐️](https://github.com/loft-sh/vcluster/stargazers) 11.4K [🚀](https://github.com/loft-sh/vcluster/network/members) 656 [💥](https://github.com/loft-sh/vcluster/issues) 230 🪪  Apache License 2.0
+### 81 - [Vcluster](https://github.com/loft-sh/vcluster) [⭐️](https://github.com/loft-sh/vcluster/stargazers) 11.4K [🚀](https://github.com/loft-sh/vcluster/network/members) 659 [💥](https://github.com/loft-sh/vcluster/issues) 233 🪪  Apache License 2.0
 *vCluster creates tenant clusters: fully isolated environments delivered as managed Kubernetes, or as the foundation for Slurm, Ray, Run:ai and inference clusters. Each gets its own API server, CRDs and RBAC, and runs on an existing cluster or standalone on bare metal. CNCF Certified Kubernetes.*
 
-### 82 - [Dex](https://github.com/dexidp/dex) [⭐️](https://github.com/dexidp/dex/stargazers) 11.3K [🚀](https://github.com/dexidp/dex/network/members) 2.0K [💥](https://github.com/dexidp/dex/issues) 233 🪪  Apache License 2.0
+### 82 - [Dex](https://github.com/dexidp/dex) [⭐️](https://github.com/dexidp/dex/stargazers) 11.3K [🚀](https://github.com/dexidp/dex/network/members) 2.0K [💥](https://github.com/dexidp/dex/issues) 215 🪪  Apache License 2.0
 *OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors*
 
 ### 83 - [Netshoot](https://github.com/nicolaka/netshoot) [⭐️](https://github.com/nicolaka/netshoot/stargazers) 11.1K [🚀](https://github.com/nicolaka/netshoot/network/members) 1.1K [💥](https://github.com/nicolaka/netshoot/issues) 45 🪪  Apache License 2.0
 *a Docker + Kubernetes network trouble-shooting swiss-army container*
 
-### 84 - [Keda](https://github.com/kedacore/keda) [⭐️](https://github.com/kedacore/keda/stargazers) 10.7K [🚀](https://github.com/kedacore/keda/network/members) 1.6K [💥](https://github.com/kedacore/keda/issues) 327 🪪  Apache License 2.0
+### 84 - [Keda](https://github.com/kedacore/keda) [⭐️](https://github.com/kedacore/keda/stargazers) 10.8K [🚀](https://github.com/kedacore/keda/network/members) 1.6K [💥](https://github.com/kedacore/keda/issues) 333 🪪  Apache License 2.0
 *KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes*
 
-### 85 - [Distribution](https://github.com/distribution/distribution) [⭐️](https://github.com/distribution/distribution/stargazers) 10.7K [🚀](https://github.com/distribution/distribution/network/members) 2.8K [💥](https://github.com/distribution/distribution/issues) 547 🪪  Apache License 2.0
+### 85 - [Distribution](https://github.com/distribution/distribution) [⭐️](https://github.com/distribution/distribution/stargazers) 10.7K [🚀](https://github.com/distribution/distribution/network/members) 2.8K [💥](https://github.com/distribution/distribution/issues) 548 🪪  Apache License 2.0
 *The toolkit to pack, ship, store, and deliver container content*
 
-### 86 - [Reloader](https://github.com/stakater/Reloader) [⭐️](https://github.com/stakater/Reloader/stargazers) 10.6K [🚀](https://github.com/stakater/Reloader/network/members) 697 [💥](https://github.com/stakater/Reloader/issues) 201 🪪  Apache License 2.0
+### 86 - [Reloader](https://github.com/stakater/Reloader) [⭐️](https://github.com/stakater/Reloader/stargazers) 10.6K [🚀](https://github.com/stakater/Reloader/network/members) 697 [💥](https://github.com/stakater/Reloader/issues) 174 🪪  Apache License 2.0
 *A Kubernetes controller to watch changes in ConfigMap and Secrets and do rolling upgrades on Pods with their associated Deployment, StatefulSet, DaemonSet and DeploymentConfig – [✩Star] if you're using it!*
 
-### 87 - [Velero](https://github.com/velero-io/velero) [⭐️](https://github.com/velero-io/velero/stargazers) 10.4K [🚀](https://github.com/velero-io/velero/network/members) 1.6K [💥](https://github.com/velero-io/velero/issues) 853 🪪  Apache License 2.0
+### 87 - [Velero](https://github.com/velero-io/velero) [⭐️](https://github.com/velero-io/velero/stargazers) 10.4K [🚀](https://github.com/velero-io/velero/network/members) 1.6K [💥](https://github.com/velero-io/velero/issues) 849 🪪  Apache License 2.0
 *Backup and migrate Kubernetes applications and their persistent volumes*
 
-### 88 - [Tilt](https://github.com/tilt-dev/tilt) [⭐️](https://github.com/tilt-dev/tilt/stargazers) 10.1K [🚀](https://github.com/tilt-dev/tilt/network/members) 433 [💥](https://github.com/tilt-dev/tilt/issues) 519 🪪  Apache License 2.0
+### 88 - [Tilt](https://github.com/tilt-dev/tilt) [⭐️](https://github.com/tilt-dev/tilt/stargazers) 10.1K [🚀](https://github.com/tilt-dev/tilt/network/members) 434 [💥](https://github.com/tilt-dev/tilt/issues) 520 🪪  Apache License 2.0
 *Define your dev environment as code. For microservice apps on Kubernetes.*
 
 ### 89 - [Prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) [⭐️](https://github.com/prometheus-operator/prometheus-operator/stargazers) 10.0K [🚀](https://github.com/prometheus-operator/prometheus-operator/network/members) 3.9K [💥](https://github.com/prometheus-operator/prometheus-operator/issues) 285 🪪  Apache License 2.0
 *Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes*
 
-### 90 - [Openbao](https://github.com/openbao/openbao) [⭐️](https://github.com/openbao/openbao/stargazers) 9.8K [🚀](https://github.com/openbao/openbao/network/members) 808 [💥](https://github.com/openbao/openbao/issues) 438 🪪  Mozilla Public License 2.0
+### 90 - [Openbao](https://github.com/openbao/openbao) [⭐️](https://github.com/openbao/openbao/stargazers) 9.8K [🚀](https://github.com/openbao/openbao/network/members) 808 [💥](https://github.com/openbao/openbao/issues) 422 🪪  Mozilla Public License 2.0
 *OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.*
 
-### 91 - [Openebs](https://github.com/openebs/openebs) [⭐️](https://github.com/openebs/openebs/stargazers) 9.8K [🚀](https://github.com/openebs/openebs/network/members) 992 [💥](https://github.com/openebs/openebs/issues) 52 🪪  Apache License 2.0
+### 91 - [Openebs](https://github.com/openebs/openebs) [⭐️](https://github.com/openebs/openebs/stargazers) 9.8K [🚀](https://github.com/openebs/openebs/network/members) 993 [💥](https://github.com/openebs/openebs/issues) 55 🪪  Apache License 2.0
 *A popular & widely deployed Open Source Container Native Storage platform for Stateful Persistent Applications on Kubernetes.*
 
-### 92 - [Cloudnative-pg](https://github.com/cloudnative-pg/cloudnative-pg) [⭐️](https://github.com/cloudnative-pg/cloudnative-pg/stargazers) 9.7K [🚀](https://github.com/cloudnative-pg/cloudnative-pg/network/members) 862 [💥](https://github.com/cloudnative-pg/cloudnative-pg/issues) 475 🪪  Apache License 2.0
+### 92 - [Cloudnative-pg](https://github.com/cloudnative-pg/cloudnative-pg) [⭐️](https://github.com/cloudnative-pg/cloudnative-pg/stargazers) 9.7K [🚀](https://github.com/cloudnative-pg/cloudnative-pg/network/members) 866 [💥](https://github.com/cloudnative-pg/cloudnative-pg/issues) 479 🪪  Apache License 2.0
 *The most popular Kubernetes Operator for PostgreSQL.*
 
 ### 93 - [Falco](https://github.com/falcosecurity/falco) [⭐️](https://github.com/falcosecurity/falco/stargazers) 9.7K [🚀](https://github.com/falcosecurity/falco/network/members) 1.1K [💥](https://github.com/falcosecurity/falco/issues) 67 🪪  Apache License 2.0
@@ -301,46 +301,46 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 94 - [Kata-containers](https://github.com/kata-containers/kata-containers) [⭐️](https://github.com/kata-containers/kata-containers/stargazers) 9.4K [🚀](https://github.com/kata-containers/kata-containers/network/members) 1.6K [💥](https://github.com/kata-containers/kata-containers/issues) 1.2K 🪪  Apache License 2.0
 *Kata Containers is an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform like containers, but provide the workload isolation and security advantages of VMs. https://katacontainers.io/*
 
-### 95 - [Kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) [⭐️](https://github.com/kubernetes-sigs/kubebuilder/stargazers) 9.4K [🚀](https://github.com/kubernetes-sigs/kubebuilder/network/members) 1.7K [💥](https://github.com/kubernetes-sigs/kubebuilder/issues) 55 🪪  Apache License 2.0
+### 95 - [Kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) [⭐️](https://github.com/kubernetes-sigs/kubebuilder/stargazers) 9.4K [🚀](https://github.com/kubernetes-sigs/kubebuilder/network/members) 1.7K [💥](https://github.com/kubernetes-sigs/kubebuilder/issues) 54 🪪  Apache License 2.0
 *Kubebuilder - SDK for building Kubernetes APIs using CRDs*
 
 ### 96 - [Sealed-secrets](https://github.com/bitnami/sealed-secrets) [⭐️](https://github.com/bitnami/sealed-secrets/stargazers) 9.3K [🚀](https://github.com/bitnami/sealed-secrets/network/members) 793 [💥](https://github.com/bitnami/sealed-secrets/issues) 79 🪪  Apache License 2.0
 *A Kubernetes controller and tool for one-way encrypted Secrets*
 
-### 97 - [Microk8s](https://github.com/canonical/microk8s) [⭐️](https://github.com/canonical/microk8s/stargazers) 9.3K [🚀](https://github.com/canonical/microk8s/network/members) 832 [💥](https://github.com/canonical/microk8s/issues) 163 🪪  Apache License 2.0
+### 97 - [Microk8s](https://github.com/canonical/microk8s) [⭐️](https://github.com/canonical/microk8s/stargazers) 9.3K [🚀](https://github.com/canonical/microk8s/network/members) 833 [💥](https://github.com/canonical/microk8s/issues) 162 🪪  Apache License 2.0
 *MicroK8s is a small, fast, single-package Kubernetes for datacenters and the edge.*
 
-### 98 - [Checkov](https://github.com/bridgecrewio/checkov) [⭐️](https://github.com/bridgecrewio/checkov/stargazers) 9.2K [🚀](https://github.com/bridgecrewio/checkov/network/members) 1.5K [💥](https://github.com/bridgecrewio/checkov/issues) 443 🪪  Apache License 2.0
+### 98 - [Checkov](https://github.com/bridgecrewio/checkov) [⭐️](https://github.com/bridgecrewio/checkov/stargazers) 9.2K [🚀](https://github.com/bridgecrewio/checkov/network/members) 1.5K [💥](https://github.com/bridgecrewio/checkov/issues) 444 🪪  Apache License 2.0
 *Prevent cloud misconfigurations and find vulnerabilities during build-time in infrastructure as code, container images and open source packages with Checkov by Bridgecrew.*
 
-### 99 - [Buildah](https://github.com/podman-container-tools/buildah) [⭐️](https://github.com/podman-container-tools/buildah/stargazers) 9.2K [🚀](https://github.com/podman-container-tools/buildah/network/members) 961 [💥](https://github.com/podman-container-tools/buildah/issues) 251 🪪  Apache License 2.0
+### 99 - [Buildah](https://github.com/podman-container-tools/buildah) [⭐️](https://github.com/podman-container-tools/buildah/stargazers) 9.2K [🚀](https://github.com/podman-container-tools/buildah/network/members) 962 [💥](https://github.com/podman-container-tools/buildah/issues) 252 🪪  Apache License 2.0
 *A tool that facilitates building OCI images.*
 
-### 100 - [Pipeline](https://github.com/tektoncd/pipeline) [⭐️](https://github.com/tektoncd/pipeline/stargazers) 9.1K [🚀](https://github.com/tektoncd/pipeline/network/members) 1.9K [💥](https://github.com/tektoncd/pipeline/issues) 610 🪪  Apache License 2.0
+### 100 - [Pipeline](https://github.com/tektoncd/pipeline) [⭐️](https://github.com/tektoncd/pipeline/stargazers) 9.1K [🚀](https://github.com/tektoncd/pipeline/network/members) 1.9K [💥](https://github.com/tektoncd/pipeline/issues) 612 🪪  Apache License 2.0
 *A cloud-native Pipeline resource.*
 
-### 101 - [Autoscaler](https://github.com/kubernetes/autoscaler) [⭐️](https://github.com/kubernetes/autoscaler/stargazers) 9.0K [🚀](https://github.com/kubernetes/autoscaler/network/members) 4.5K [💥](https://github.com/kubernetes/autoscaler/issues) 315 🪪  Apache License 2.0
+### 101 - [Autoscaler](https://github.com/kubernetes/autoscaler) [⭐️](https://github.com/kubernetes/autoscaler/stargazers) 9.0K [🚀](https://github.com/kubernetes/autoscaler/network/members) 4.5K [💥](https://github.com/kubernetes/autoscaler/issues) 312 🪪  Apache License 2.0
 *Autoscaling components for Kubernetes*
 
 ### 102 - [Aws-vault](https://github.com/99designs/aws-vault) [⭐️](https://github.com/99designs/aws-vault/stargazers) 8.9K [🚀](https://github.com/99designs/aws-vault/network/members) 821 [💥](https://github.com/99designs/aws-vault/issues) 3 🪪  MIT License
 *A vault for securely storing and accessing AWS credentials in development environments*
 
-### 103 - [Fission](https://github.com/fission/fission) [⭐️](https://github.com/fission/fission/stargazers) 8.9K [🚀](https://github.com/fission/fission/network/members) 793 [💥](https://github.com/fission/fission/issues) 45 🪪  Apache License 2.0
+### 103 - [Fission](https://github.com/fission/fission) [⭐️](https://github.com/fission/fission/stargazers) 8.9K [🚀](https://github.com/fission/fission/network/members) 794 [💥](https://github.com/fission/fission/issues) 47 🪪  Apache License 2.0
 *Fast and Simple Serverless Functions for Kubernetes*
 
-### 104 - [Flux2](https://github.com/fluxcd/flux2) [⭐️](https://github.com/fluxcd/flux2/stargazers) 8.8K [🚀](https://github.com/fluxcd/flux2/network/members) 862 [💥](https://github.com/fluxcd/flux2/issues) 261 🪪  Apache License 2.0
+### 104 - [Flux2](https://github.com/fluxcd/flux2) [⭐️](https://github.com/fluxcd/flux2/stargazers) 8.8K [🚀](https://github.com/fluxcd/flux2/network/members) 864 [💥](https://github.com/fluxcd/flux2/issues) 262 🪪  Apache License 2.0
 *Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.*
 
-### 105 - [Alertmanager](https://github.com/prometheus/alertmanager) [⭐️](https://github.com/prometheus/alertmanager/stargazers) 8.7K [🚀](https://github.com/prometheus/alertmanager/network/members) 2.5K [💥](https://github.com/prometheus/alertmanager/issues) 489 🪪  Apache License 2.0
+### 105 - [Alertmanager](https://github.com/prometheus/alertmanager) [⭐️](https://github.com/prometheus/alertmanager/stargazers) 8.7K [🚀](https://github.com/prometheus/alertmanager/network/members) 2.5K [💥](https://github.com/prometheus/alertmanager/issues) 492 🪪  Apache License 2.0
 *Prometheus Alertmanager*
 
-### 106 - [Ko](https://github.com/ko-build/ko) [⭐️](https://github.com/ko-build/ko/stargazers) 8.6K [🚀](https://github.com/ko-build/ko/network/members) 475 [💥](https://github.com/ko-build/ko/issues) 58 🪪  Apache License 2.0
+### 106 - [Ko](https://github.com/ko-build/ko) [⭐️](https://github.com/ko-build/ko/stargazers) 8.6K [🚀](https://github.com/ko-build/ko/network/members) 476 [💥](https://github.com/ko-build/ko/issues) 59 🪪  Apache License 2.0
 *Build and deploy Go applications*
 
-### 107 - [Kyverno](https://github.com/kyverno/kyverno) [⭐️](https://github.com/kyverno/kyverno/stargazers) 8.4K [🚀](https://github.com/kyverno/kyverno/network/members) 1.8K [💥](https://github.com/kyverno/kyverno/issues) 906 🪪  Apache License 2.0
+### 107 - [Kyverno](https://github.com/kyverno/kyverno) [⭐️](https://github.com/kyverno/kyverno/stargazers) 8.4K [🚀](https://github.com/kyverno/kyverno/network/members) 1.8K [💥](https://github.com/kyverno/kyverno/issues) 902 🪪  Apache License 2.0
 *Unified Policy as Code*
 
-### 108 - [Metallb](https://github.com/metallb/metallb) [⭐️](https://github.com/metallb/metallb/stargazers) 8.4K [🚀](https://github.com/metallb/metallb/network/members) 1.1K [💥](https://github.com/metallb/metallb/issues) 96 🪪  Apache License 2.0
+### 108 - [Metallb](https://github.com/metallb/metallb) [⭐️](https://github.com/metallb/metallb/stargazers) 8.4K [🚀](https://github.com/metallb/metallb/network/members) 1.1K [💥](https://github.com/metallb/metallb/issues) 97 🪪  Apache License 2.0
 *A network load-balancer implementation for Kubernetes using standard routing protocols*
 
 ### 109 - [Kube-bench](https://github.com/aquasecurity/kube-bench) [⭐️](https://github.com/aquasecurity/kube-bench/stargazers) 8.3K [🚀](https://github.com/aquasecurity/kube-bench/network/members) 1.3K [💥](https://github.com/aquasecurity/kube-bench/issues) 121 🪪  Apache License 2.0
@@ -349,10 +349,10 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 110 - [Longhorn](https://github.com/longhorn/longhorn) [⭐️](https://github.com/longhorn/longhorn/stargazers) 8.1K [🚀](https://github.com/longhorn/longhorn/network/members) 760 [💥](https://github.com/longhorn/longhorn/issues) 1.9K 🪪  Apache License 2.0
 *Cloud-Native distributed storage built on and for Kubernetes*
 
-### 111 - [Spec](https://github.com/score-spec/spec) [⭐️](https://github.com/score-spec/spec/stargazers) 8.1K [🚀](https://github.com/score-spec/spec/network/members) 2.1K [💥](https://github.com/score-spec/spec/issues) 11 🪪  Apache License 2.0
+### 111 - [Spec](https://github.com/score-spec/spec) [⭐️](https://github.com/score-spec/spec/stargazers) 8.1K [🚀](https://github.com/score-spec/spec/network/members) 2.1K [💥](https://github.com/score-spec/spec/issues) 14 🪪  Apache License 2.0
 *The Score Specification provides a developer-centric and platform-agnostic Workload specification to improve developer productivity and experience. It eliminates configuration inconsistencies between environments.*
 
-### 112 - [Steampipe](https://github.com/turbot/steampipe) [⭐️](https://github.com/turbot/steampipe/stargazers) 8.0K [🚀](https://github.com/turbot/steampipe/network/members) 350 [💥](https://github.com/turbot/steampipe/issues) 10 🪪  GNU Affero General Public License v3.0
+### 112 - [Steampipe](https://github.com/turbot/steampipe) [⭐️](https://github.com/turbot/steampipe/stargazers) 8.0K [🚀](https://github.com/turbot/steampipe/network/members) 350 [💥](https://github.com/turbot/steampipe/issues) 7 🪪  GNU Affero General Public License v3.0
 *Zero-ETL, infinite possibilities. Live query APIs, code & more with SQL. No DB required.*
 
 ### 113 - [Chaos-mesh](https://github.com/chaos-mesh/chaos-mesh) [⭐️](https://github.com/chaos-mesh/chaos-mesh/stargazers) 8.0K [🚀](https://github.com/chaos-mesh/chaos-mesh/network/members) 1.0K [💥](https://github.com/chaos-mesh/chaos-mesh/issues) 383 🪪  Apache License 2.0
@@ -361,7 +361,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 114 - [Headlamp](https://github.com/kubernetes-sigs/headlamp) [⭐️](https://github.com/kubernetes-sigs/headlamp/stargazers) 7.8K [🚀](https://github.com/kubernetes-sigs/headlamp/network/members) 1.3K [💥](https://github.com/kubernetes-sigs/headlamp/issues) 1.4K 🪪  Apache License 2.0
 *A Kubernetes web UI that is fully-featured, user-friendly and extensible*
 
-### 115 - [Karpenter-provider-aws](https://github.com/aws/karpenter-provider-aws) [⭐️](https://github.com/aws/karpenter-provider-aws/stargazers) 7.7K [🚀](https://github.com/aws/karpenter-provider-aws/network/members) 1.3K [💥](https://github.com/aws/karpenter-provider-aws/issues) 325 🪪  Apache License 2.0
+### 115 - [Karpenter-provider-aws](https://github.com/aws/karpenter-provider-aws) [⭐️](https://github.com/aws/karpenter-provider-aws/stargazers) 7.7K [🚀](https://github.com/aws/karpenter-provider-aws/network/members) 1.3K [💥](https://github.com/aws/karpenter-provider-aws/issues) 329 🪪  Apache License 2.0
 *Karpenter is a Kubernetes Node Autoscaler built for flexibility, performance, and simplicity.*
 
 ### 116 - [Kubeedge](https://github.com/kubeedge/kubeedge) [⭐️](https://github.com/kubeedge/kubeedge/stargazers) 7.6K [🚀](https://github.com/kubeedge/kubeedge/network/members) 2.0K [💥](https://github.com/kubeedge/kubeedge/issues) 1.5K 🪪  Apache License 2.0
@@ -370,25 +370,25 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 117 - [K3sup](https://github.com/alexellis/k3sup) [⭐️](https://github.com/alexellis/k3sup/stargazers) 7.4K [🚀](https://github.com/alexellis/k3sup/network/members) 431 [💥](https://github.com/alexellis/k3sup/issues) 33 🪪  Other
 *bootstrap K3s over SSH in < 60s 🚀*
 
-### 118 - [Calico](https://github.com/projectcalico/calico) [⭐️](https://github.com/projectcalico/calico/stargazers) 7.4K [🚀](https://github.com/projectcalico/calico/network/members) 1.6K [💥](https://github.com/projectcalico/calico/issues) 298 🪪  Apache License 2.0
+### 118 - [Calico](https://github.com/projectcalico/calico) [⭐️](https://github.com/projectcalico/calico/stargazers) 7.4K [🚀](https://github.com/projectcalico/calico/network/members) 1.6K [💥](https://github.com/projectcalico/calico/issues) 303 🪪  Apache License 2.0
 *Cloud native networking and network security*
 
-### 119 - [Telepresence](https://github.com/telepresenceio/telepresence) [⭐️](https://github.com/telepresenceio/telepresence/stargazers) 7.3K [🚀](https://github.com/telepresenceio/telepresence/network/members) 591 [💥](https://github.com/telepresenceio/telepresence/issues) 8 🪪  Apache License 2.0
+### 119 - [Telepresence](https://github.com/telepresenceio/telepresence) [⭐️](https://github.com/telepresenceio/telepresence/stargazers) 7.3K [🚀](https://github.com/telepresenceio/telepresence/network/members) 591 [💥](https://github.com/telepresenceio/telepresence/issues) 10 🪪  Apache License 2.0
 *Local development against a remote Kubernetes or OpenShift cluster*
 
 ### 120 - [Fabio](https://github.com/fabiolb/fabio) [⭐️](https://github.com/fabiolb/fabio/stargazers) 7.3K [🚀](https://github.com/fabiolb/fabio/network/members) 619 [💥](https://github.com/fabiolb/fabio/issues) 249 🪪  MIT License
 *Consul Load-Balancing made simple*
 
-### 121 - [Kubevirt](https://github.com/kubevirt/kubevirt) [⭐️](https://github.com/kubevirt/kubevirt/stargazers) 7.3K [🚀](https://github.com/kubevirt/kubevirt/network/members) 1.9K [💥](https://github.com/kubevirt/kubevirt/issues) 832 🪪  Apache License 2.0
+### 121 - [Kubevirt](https://github.com/kubevirt/kubevirt) [⭐️](https://github.com/kubevirt/kubevirt/stargazers) 7.3K [🚀](https://github.com/kubevirt/kubevirt/network/members) 1.9K [💥](https://github.com/kubevirt/kubevirt/issues) 827 🪪  Apache License 2.0
 *Kubernetes Virtualization API and runtime in order to define and manage virtual machines.*
 
 ### 122 - [Che](https://github.com/eclipse-che/che) [⭐️](https://github.com/eclipse-che/che/stargazers) 7.1K [🚀](https://github.com/eclipse-che/che/network/members) 1.2K [💥](https://github.com/eclipse-che/che/issues) 203 🪪  Eclipse Public License 2.0
 *Kubernetes based Cloud Development Environments for Enterprise Teams*
 
-### 123 - [Krew](https://github.com/kubernetes-sigs/krew) [⭐️](https://github.com/kubernetes-sigs/krew/stargazers) 7.0K [🚀](https://github.com/kubernetes-sigs/krew/network/members) 414 [💥](https://github.com/kubernetes-sigs/krew/issues) 28 🪪  Apache License 2.0
+### 123 - [Krew](https://github.com/kubernetes-sigs/krew) [⭐️](https://github.com/kubernetes-sigs/krew/stargazers) 7.0K [🚀](https://github.com/kubernetes-sigs/krew/network/members) 413 [💥](https://github.com/kubernetes-sigs/krew/issues) 28 🪪  Apache License 2.0
 *📦 Find and install kubectl plugins*
 
-### 124 - [External-secrets](https://github.com/external-secrets/external-secrets) [⭐️](https://github.com/external-secrets/external-secrets/stargazers) 7.0K [🚀](https://github.com/external-secrets/external-secrets/network/members) 1.5K [💥](https://github.com/external-secrets/external-secrets/issues) 363 🪪  Apache License 2.0
+### 124 - [External-secrets](https://github.com/external-secrets/external-secrets) [⭐️](https://github.com/external-secrets/external-secrets/stargazers) 7.0K [🚀](https://github.com/external-secrets/external-secrets/network/members) 1.5K [💥](https://github.com/external-secrets/external-secrets/issues) 368 🪪  Apache License 2.0
 *External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets.*
 
 ### 125 - [Openwhisk](https://github.com/apache/openwhisk) [⭐️](https://github.com/apache/openwhisk/stargazers) 6.8K [🚀](https://github.com/apache/openwhisk/network/members) 1.1K [💥](https://github.com/apache/openwhisk/issues) 437 🪪  Apache License 2.0
@@ -397,13 +397,13 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 126 - [Zabbix](https://github.com/zabbix/zabbix) [⭐️](https://github.com/zabbix/zabbix/stargazers) 6.7K [🚀](https://github.com/zabbix/zabbix/network/members) 1.3K [💥](https://github.com/zabbix/zabbix/issues) 117 🪪  GNU Affero General Public License v3.0
 *Real-time monitoring of IT components and services, such as networks, servers, VMs, applications and the cloud.*
 
-### 127 - [K3d](https://github.com/k3d-io/k3d) [⭐️](https://github.com/k3d-io/k3d/stargazers) 6.6K [🚀](https://github.com/k3d-io/k3d/network/members) 561 [💥](https://github.com/k3d-io/k3d/issues) 330 🪪  MIT License
+### 127 - [K3d](https://github.com/k3d-io/k3d) [⭐️](https://github.com/k3d-io/k3d/stargazers) 6.6K [🚀](https://github.com/k3d-io/k3d/network/members) 562 [💥](https://github.com/k3d-io/k3d/issues) 331 🪪  MIT License
 *Little helper to run CNCF's k3s in Docker*
 
-### 128 - [K0s](https://github.com/k0sproject/k0s) [⭐️](https://github.com/k0sproject/k0s/stargazers) 6.6K [🚀](https://github.com/k0sproject/k0s/network/members) 556 [💥](https://github.com/k0sproject/k0s/issues) 261 🪪  Other
+### 128 - [K0s](https://github.com/k0sproject/k0s) [⭐️](https://github.com/k0sproject/k0s/stargazers) 6.6K [🚀](https://github.com/k0sproject/k0s/network/members) 556 [💥](https://github.com/k0sproject/k0s/issues) 265 🪪  Other
 *k0s - The Zero Friction Kubernetes*
 
-### 129 - [Cosign](https://github.com/sigstore/cosign) [⭐️](https://github.com/sigstore/cosign/stargazers) 6.5K [🚀](https://github.com/sigstore/cosign/network/members) 881 [💥](https://github.com/sigstore/cosign/issues) 172 🪪  Apache License 2.0
+### 129 - [Cosign](https://github.com/sigstore/cosign) [⭐️](https://github.com/sigstore/cosign/stargazers) 6.5K [🚀](https://github.com/sigstore/cosign/network/members) 883 [💥](https://github.com/sigstore/cosign/issues) 171 🪪  Apache License 2.0
 *Code signing and transparency for containers and binaries*
 
 ### 130 - [Pixie](https://github.com/pixie-io/pixie) [⭐️](https://github.com/pixie-io/pixie/stargazers) 6.5K [🚀](https://github.com/pixie-io/pixie/network/members) 507 [💥](https://github.com/pixie-io/pixie/issues) 435 🪪  Apache License 2.0
@@ -412,10 +412,10 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 131 - [Popeye](https://github.com/derailed/popeye) [⭐️](https://github.com/derailed/popeye/stargazers) 6.4K [🚀](https://github.com/derailed/popeye/network/members) 361 [💥](https://github.com/derailed/popeye/issues) 74 🪪  Other
 *👀 A Kubernetes cluster resource sanitizer*
 
-### 132 - [Podman-compose](https://github.com/containers/podman-compose) [⭐️](https://github.com/containers/podman-compose/stargazers) 6.3K [🚀](https://github.com/containers/podman-compose/network/members) 657 [💥](https://github.com/containers/podman-compose/issues) 274 🪪  GNU General Public License v2.0
+### 132 - [Podman-compose](https://github.com/containers/podman-compose) [⭐️](https://github.com/containers/podman-compose/stargazers) 6.3K [🚀](https://github.com/containers/podman-compose/network/members) 658 [💥](https://github.com/containers/podman-compose/issues) 276 🪪  GNU General Public License v2.0
 *a script to run docker-compose.yml using podman*
 
-### 133 - [Kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) [⭐️](https://github.com/kubernetes/kube-state-metrics/stargazers) 6.2K [🚀](https://github.com/kubernetes/kube-state-metrics/network/members) 2.2K [💥](https://github.com/kubernetes/kube-state-metrics/issues) 108 🪪  Apache License 2.0
+### 133 - [Kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) [⭐️](https://github.com/kubernetes/kube-state-metrics/stargazers) 6.2K [🚀](https://github.com/kubernetes/kube-state-metrics/network/members) 2.2K [💥](https://github.com/kubernetes/kube-state-metrics/issues) 107 🪪  Apache License 2.0
 *Add-on agent to generate and expose cluster-level metrics.*
 
 ### 134 - [Octant](https://github.com/vmware-archive/octant) [⭐️](https://github.com/vmware-archive/octant/stargazers) 6.2K [🚀](https://github.com/vmware-archive/octant/network/members) 481 [💥](https://github.com/vmware-archive/octant/issues) 286 🪪  Apache License 2.0 💀 Officially archived
@@ -424,7 +424,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 135 - [Volcano](https://github.com/volcano-sh/volcano) [⭐️](https://github.com/volcano-sh/volcano/stargazers) 6.1K [🚀](https://github.com/volcano-sh/volcano/network/members) 1.7K [💥](https://github.com/volcano-sh/volcano/issues) 1.1K 🪪  Apache License 2.0
 *A Cloud Native Batch System (Project under CNCF)*
 
-### 136 - [Serving](https://github.com/knative/serving) [⭐️](https://github.com/knative/serving/stargazers) 6.1K [🚀](https://github.com/knative/serving/network/members) 1.2K [💥](https://github.com/knative/serving/issues) 186 🪪  Apache License 2.0
+### 136 - [Serving](https://github.com/knative/serving) [⭐️](https://github.com/knative/serving/stargazers) 6.1K [🚀](https://github.com/knative/serving/network/members) 1.2K [💥](https://github.com/knative/serving/issues) 188 🪪  Apache License 2.0
 *Kubernetes-based, scale-to-zero, request-driven compute*
 
 ### 137 - [Blackbox_exporter](https://github.com/prometheus/blackbox_exporter) [⭐️](https://github.com/prometheus/blackbox_exporter/stargazers) 6.0K [🚀](https://github.com/prometheus/blackbox_exporter/network/members) 1.2K [💥](https://github.com/prometheus/blackbox_exporter/issues) 134 🪪  Apache License 2.0
@@ -433,16 +433,16 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 138 - [Kubernetes-goat](https://github.com/madhuakula/kubernetes-goat) [⭐️](https://github.com/madhuakula/kubernetes-goat/stargazers) 5.9K [🚀](https://github.com/madhuakula/kubernetes-goat/network/members) 1.1K [💥](https://github.com/madhuakula/kubernetes-goat/issues) 29 🪪  MIT License
 *Kubernetes Goat is a "Vulnerable by Design" cluster environment to learn and practice Kubernetes security using an interactive hands-on playground 🚀*
 
-### 139 - [Freelens](https://github.com/freelensapp/freelens) [⭐️](https://github.com/freelensapp/freelens/stargazers) 5.9K [🚀](https://github.com/freelensapp/freelens/network/members) 392 [💥](https://github.com/freelensapp/freelens/issues) 241 🪪  MIT License
+### 139 - [Freelens](https://github.com/freelensapp/freelens) [⭐️](https://github.com/freelensapp/freelens/stargazers) 5.9K [🚀](https://github.com/freelensapp/freelens/network/members) 394 [💥](https://github.com/freelensapp/freelens/issues) 248 🪪  MIT License
 *Free IDE for Kubernetes*
 
 ### 140 - [Fn](https://github.com/fnproject/fn) [⭐️](https://github.com/fnproject/fn/stargazers) 5.9K [🚀](https://github.com/fnproject/fn/network/members) 403 [💥](https://github.com/fnproject/fn/issues) 160 🪪  Apache License 2.0
 *The container native, cloud agnostic serverless platform.*
 
-### 141 - [Scope](https://github.com/weaveworks/scope) [⭐️](https://github.com/weaveworks/scope/stargazers) 5.9K [🚀](https://github.com/weaveworks/scope/network/members) 717 [💥](https://github.com/weaveworks/scope/issues) 455 🪪  Apache License 2.0
+### 141 - [Scope](https://github.com/weaveworks/scope) [⭐️](https://github.com/weaveworks/scope/stargazers) 5.9K [🚀](https://github.com/weaveworks/scope/network/members) 716 [💥](https://github.com/weaveworks/scope/issues) 455 🪪  Apache License 2.0
 *Monitoring, visualisation & management for Docker & Kubernetes*
 
-### 142 - [Tflint](https://github.com/terraform-linters/tflint) [⭐️](https://github.com/terraform-linters/tflint/stargazers) 5.8K [🚀](https://github.com/terraform-linters/tflint/network/members) 435 [💥](https://github.com/terraform-linters/tflint/issues) 31 🪪  Mozilla Public License 2.0
+### 142 - [Tflint](https://github.com/terraform-linters/tflint) [⭐️](https://github.com/terraform-linters/tflint/stargazers) 5.8K [🚀](https://github.com/terraform-linters/tflint/network/members) 436 [💥](https://github.com/terraform-linters/tflint/issues) 32 🪪  Mozilla Public License 2.0
 *A Pluggable Terraform Linter*
 
 ### 143 - [Helm-dashboard](https://github.com/komodorio/helm-dashboard) [⭐️](https://github.com/komodorio/helm-dashboard/stargazers) 5.8K [🚀](https://github.com/komodorio/helm-dashboard/network/members) 367 [💥](https://github.com/komodorio/helm-dashboard/issues) 11 🪪  Apache License 2.0
@@ -457,22 +457,22 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 146 - [Litmus](https://github.com/litmuschaos/litmus) [⭐️](https://github.com/litmuschaos/litmus/stargazers) 5.7K [🚀](https://github.com/litmuschaos/litmus/network/members) 922 [💥](https://github.com/litmuschaos/litmus/issues) 509 🪪  Apache License 2.0
 *Litmus helps SREs and developers practice chaos engineering in a Cloud-native way. Chaos experiments are published at the ChaosHub (https://hub.litmuschaos.io). Community notes is at https://hackmd.io/a4Zu_sH4TZGeih-xCimi3Q*
 
-### 147 - [Cri-o](https://github.com/cri-o/cri-o) [⭐️](https://github.com/cri-o/cri-o/stargazers) 5.7K [🚀](https://github.com/cri-o/cri-o/network/members) 1.2K [💥](https://github.com/cri-o/cri-o/issues) 150 🪪  Apache License 2.0
+### 147 - [Cri-o](https://github.com/cri-o/cri-o) [⭐️](https://github.com/cri-o/cri-o/stargazers) 5.7K [🚀](https://github.com/cri-o/cri-o/network/members) 1.2K [💥](https://github.com/cri-o/cri-o/issues) 154 🪪  Apache License 2.0
 *Open Container Initiative-based implementation of Kubernetes Container Runtime Interface*
 
-### 148 - [Devtron](https://github.com/devtron-labs/devtron) [⭐️](https://github.com/devtron-labs/devtron/stargazers) 5.6K [🚀](https://github.com/devtron-labs/devtron/network/members) 617 [💥](https://github.com/devtron-labs/devtron/issues) 799 🪪  Apache License 2.0
+### 148 - [Devtron](https://github.com/devtron-labs/devtron) [⭐️](https://github.com/devtron-labs/devtron/stargazers) 5.6K [🚀](https://github.com/devtron-labs/devtron/network/members) 617 [💥](https://github.com/devtron-labs/devtron/issues) 801 🪪  Apache License 2.0
 *The only Kubernetes dashboard you need*
 
 ### 149 - [Descheduler](https://github.com/kubernetes-sigs/descheduler) [⭐️](https://github.com/kubernetes-sigs/descheduler/stargazers) 5.6K [🚀](https://github.com/kubernetes-sigs/descheduler/network/members) 827 [💥](https://github.com/kubernetes-sigs/descheduler/issues) 73 🪪  Apache License 2.0
 *Descheduler for Kubernetes*
 
-### 150 - [Mirrord](https://github.com/metalbear-co/mirrord) [⭐️](https://github.com/metalbear-co/mirrord/stargazers) 5.4K [🚀](https://github.com/metalbear-co/mirrord/network/members) 231 [💥](https://github.com/metalbear-co/mirrord/issues) 86 🪪  MIT License
+### 150 - [Mirrord](https://github.com/metalbear-co/mirrord) [⭐️](https://github.com/metalbear-co/mirrord/stargazers) 5.4K [🚀](https://github.com/metalbear-co/mirrord/network/members) 231 [💥](https://github.com/metalbear-co/mirrord/issues) 72 🪪  MIT License
 *Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic.*
 
-### 151 - [Flagger](https://github.com/fluxcd/flagger) [⭐️](https://github.com/fluxcd/flagger/stargazers) 5.4K [🚀](https://github.com/fluxcd/flagger/network/members) 814 [💥](https://github.com/fluxcd/flagger/issues) 420 🪪  Apache License 2.0
+### 151 - [Flagger](https://github.com/fluxcd/flagger) [⭐️](https://github.com/fluxcd/flagger/stargazers) 5.4K [🚀](https://github.com/fluxcd/flagger/network/members) 814 [💥](https://github.com/fluxcd/flagger/issues) 419 🪪  Apache License 2.0
 *Progressive delivery Kubernetes operator (Canary, A/B Testing and Blue/Green deployments)*
 
-### 152 - [Kruise](https://github.com/openkruise/kruise) [⭐️](https://github.com/openkruise/kruise/stargazers) 5.4K [🚀](https://github.com/openkruise/kruise/network/members) 976 [💥](https://github.com/openkruise/kruise/issues) 193 🪪  Other
+### 152 - [Kruise](https://github.com/openkruise/kruise) [⭐️](https://github.com/openkruise/kruise/stargazers) 5.4K [🚀](https://github.com/openkruise/kruise/network/members) 976 [💥](https://github.com/openkruise/kruise/issues) 194 🪪  Other
 *Automated management of large-scale applications on Kubernetes (incubating project under CNCF)*
 
 ### 153 - [Wing](https://github.com/winglang/wing) [⭐️](https://github.com/winglang/wing/stargazers) 5.4K [🚀](https://github.com/winglang/wing/network/members) 219 [💥](https://github.com/winglang/wing/issues) 880 🪪  Other
@@ -484,7 +484,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 155 - [Devspace](https://github.com/devspace-sh/devspace) [⭐️](https://github.com/devspace-sh/devspace/stargazers) 5.2K [🚀](https://github.com/devspace-sh/devspace/network/members) 429 [💥](https://github.com/devspace-sh/devspace/issues) 161 🪪  Apache License 2.0
 *DevSpace - The Fastest Developer Tool for Kubernetes ⚡ Automate your deployment workflow with DevSpace and develop software directly inside Kubernetes.*
 
-### 156 - [Helmfile](https://github.com/helmfile/helmfile) [⭐️](https://github.com/helmfile/helmfile/stargazers) 5.2K [🚀](https://github.com/helmfile/helmfile/network/members) 392 [💥](https://github.com/helmfile/helmfile/issues) 13 🪪  MIT License
+### 156 - [Helmfile](https://github.com/helmfile/helmfile) [⭐️](https://github.com/helmfile/helmfile/stargazers) 5.2K [🚀](https://github.com/helmfile/helmfile/network/members) 393 [💥](https://github.com/helmfile/helmfile/issues) 9 🪪  MIT License
 *Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD.*
 
 ### 157 - [Eksctl](https://github.com/eksctl-io/eksctl) [⭐️](https://github.com/eksctl-io/eksctl/stargazers) 5.2K [🚀](https://github.com/eksctl-io/eksctl/network/members) 1.5K [💥](https://github.com/eksctl-io/eksctl/issues) 96 🪪  Other
@@ -499,37 +499,37 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 160 - [Stern](https://github.com/stern/stern) [⭐️](https://github.com/stern/stern/stargazers) 4.9K [🚀](https://github.com/stern/stern/network/members) 193 [💥](https://github.com/stern/stern/issues) 21 🪪  Apache License 2.0
 *⎈ Multi pod and container log tailing for Kubernetes*
 
-### 161 - [Lxd](https://github.com/canonical/lxd) [⭐️](https://github.com/canonical/lxd/stargazers) 4.8K [🚀](https://github.com/canonical/lxd/network/members) 1.0K [💥](https://github.com/canonical/lxd/issues) 533 🪪  GNU Affero General Public License v3.0
+### 161 - [Lxd](https://github.com/canonical/lxd) [⭐️](https://github.com/canonical/lxd/stargazers) 4.8K [🚀](https://github.com/canonical/lxd/network/members) 1.0K [💥](https://github.com/canonical/lxd/issues) 542 🪪  GNU Affero General Public License v3.0
 *Powerful system container and virtual machine manager*
 
-### 162 - [Cdk8s](https://github.com/cdk8s-team/cdk8s) [⭐️](https://github.com/cdk8s-team/cdk8s/stargazers) 4.8K [🚀](https://github.com/cdk8s-team/cdk8s/network/members) 310 [💥](https://github.com/cdk8s-team/cdk8s/issues) 70 🪪  Apache License 2.0
+### 162 - [Cdk8s](https://github.com/cdk8s-team/cdk8s) [⭐️](https://github.com/cdk8s-team/cdk8s/stargazers) 4.8K [🚀](https://github.com/cdk8s-team/cdk8s/network/members) 309 [💥](https://github.com/cdk8s-team/cdk8s/issues) 70 🪪  Apache License 2.0
 *Define Kubernetes native apps and abstractions using object-oriented programming*
 
 ### 163 - [Stolon](https://github.com/sorintlab/stolon) [⭐️](https://github.com/sorintlab/stolon/stargazers) 4.8K [🚀](https://github.com/sorintlab/stolon/network/members) 449 [💥](https://github.com/sorintlab/stolon/issues) 154 🪪  Apache License 2.0
 *PostgreSQL cloud native High Availability and more.*
 
-### 164 - [Netwatch](https://github.com/matthart1983/netwatch) [⭐️](https://github.com/matthart1983/netwatch/stargazers) 4.7K [🚀](https://github.com/matthart1983/netwatch/network/members) 242 [💥](https://github.com/matthart1983/netwatch/issues) 10 🪪  MIT License
+### 164 - [Netwatch](https://github.com/matthart1983/netwatch) [⭐️](https://github.com/matthart1983/netwatch/stargazers) 4.7K [🚀](https://github.com/matthart1983/netwatch/network/members) 244 [💥](https://github.com/matthart1983/netwatch/issues) 9 🪪  MIT License
 *Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.*
 
-### 165 - [Docker-agent](https://github.com/docker/docker-agent) [⭐️](https://github.com/docker/docker-agent/stargazers) 4.7K [🚀](https://github.com/docker/docker-agent/network/members) 638 [💥](https://github.com/docker/docker-agent/issues) 102 🪪  Apache License 2.0
+### 165 - [Docker-agent](https://github.com/docker/docker-agent) [⭐️](https://github.com/docker/docker-agent/stargazers) 4.7K [🚀](https://github.com/docker/docker-agent/network/members) 640 [💥](https://github.com/docker/docker-agent/issues) 93 🪪  Apache License 2.0
 *AI Agent Builder and Runtime by Docker Engineering*
 
-### 166 - [Werf](https://github.com/werf/werf) [⭐️](https://github.com/werf/werf/stargazers) 4.7K [🚀](https://github.com/werf/werf/network/members) 242 [💥](https://github.com/werf/werf/issues) 14 🪪  Apache License 2.0
+### 166 - [Werf](https://github.com/werf/werf) [⭐️](https://github.com/werf/werf/stargazers) 4.7K [🚀](https://github.com/werf/werf/network/members) 242 [💥](https://github.com/werf/werf/issues) 12 🪪  Apache License 2.0
 *A solution for implementing efficient and consistent software delivery to Kubernetes facilitating best practices.*
 
 ### 167 - [Jx](https://github.com/jenkins-x/jx) [⭐️](https://github.com/jenkins-x/jx/stargazers) 4.6K [🚀](https://github.com/jenkins-x/jx/network/members) 783 [💥](https://github.com/jenkins-x/jx/issues) 141 🪪  Apache License 2.0
 *Jenkins X provides automated CI+CD for Kubernetes with Preview Environments on Pull Requests using Cloud Native pipelines from Tekton*
 
-### 168 - [Virtual-kubelet](https://github.com/virtual-kubelet/virtual-kubelet) [⭐️](https://github.com/virtual-kubelet/virtual-kubelet/stargazers) 4.5K [🚀](https://github.com/virtual-kubelet/virtual-kubelet/network/members) 673 [💥](https://github.com/virtual-kubelet/virtual-kubelet/issues) 78 🪪  Apache License 2.0
+### 168 - [Virtual-kubelet](https://github.com/virtual-kubelet/virtual-kubelet) [⭐️](https://github.com/virtual-kubelet/virtual-kubelet/stargazers) 4.5K [🚀](https://github.com/virtual-kubelet/virtual-kubelet/network/members) 674 [💥](https://github.com/virtual-kubelet/virtual-kubelet/issues) 79 🪪  Apache License 2.0
 *Virtual Kubelet is an open source Kubernetes kubelet implementation.*
 
-### 169 - [Buildx](https://github.com/docker/buildx) [⭐️](https://github.com/docker/buildx/stargazers) 4.5K [🚀](https://github.com/docker/buildx/network/members) 713 [💥](https://github.com/docker/buildx/issues) 295 🪪  Apache License 2.0
-*Docker CLI plugin for extended build capabilities with BuildKit*
-
-### 170 - [Radar](https://github.com/skyhook-io/radar) [⭐️](https://github.com/skyhook-io/radar/stargazers) 4.5K [🚀](https://github.com/skyhook-io/radar/network/members) 309 [💥](https://github.com/skyhook-io/radar/issues) 137 🪪  Apache License 2.0
+### 169 - [Radar](https://github.com/skyhook-io/radar) [⭐️](https://github.com/skyhook-io/radar/stargazers) 4.5K [🚀](https://github.com/skyhook-io/radar/network/members) 310 [💥](https://github.com/skyhook-io/radar/issues) 135 🪪  Apache License 2.0
 *The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.*
 
-### 171 - [Cluster-api](https://github.com/kubernetes-sigs/cluster-api) [⭐️](https://github.com/kubernetes-sigs/cluster-api/stargazers) 4.4K [🚀](https://github.com/kubernetes-sigs/cluster-api/network/members) 1.6K [💥](https://github.com/kubernetes-sigs/cluster-api/issues) 168 🪪  Apache License 2.0
+### 170 - [Buildx](https://github.com/docker/buildx) [⭐️](https://github.com/docker/buildx/stargazers) 4.5K [🚀](https://github.com/docker/buildx/network/members) 714 [💥](https://github.com/docker/buildx/issues) 299 🪪  Apache License 2.0
+*Docker CLI plugin for extended build capabilities with BuildKit*
+
+### 171 - [Cluster-api](https://github.com/kubernetes-sigs/cluster-api) [⭐️](https://github.com/kubernetes-sigs/cluster-api/stargazers) 4.4K [🚀](https://github.com/kubernetes-sigs/cluster-api/network/members) 1.6K [💥](https://github.com/kubernetes-sigs/cluster-api/issues) 169 🪪  Apache License 2.0
 *Home for Cluster API, a subproject of sig-cluster-lifecycle*
 
 ### 172 - [OpenLens](https://github.com/MuhammedKalkan/OpenLens) [⭐️](https://github.com/MuhammedKalkan/OpenLens/stargazers) 4.4K [🚀](https://github.com/MuhammedKalkan/OpenLens/network/members) 321 [💥](https://github.com/MuhammedKalkan/OpenLens/issues) 9 🪪  N.A.
@@ -538,7 +538,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 173 - [Hubble](https://github.com/cilium/hubble) [⭐️](https://github.com/cilium/hubble/stargazers) 4.4K [🚀](https://github.com/cilium/hubble/network/members) 302 [💥](https://github.com/cilium/hubble/issues) 43 🪪  Apache License 2.0
 *Hubble - Network, Service & Security Observability for Kubernetes using eBPF*
 
-### 174 - [Gatekeeper](https://github.com/open-policy-agent/gatekeeper) [⭐️](https://github.com/open-policy-agent/gatekeeper/stargazers) 4.3K [🚀](https://github.com/open-policy-agent/gatekeeper/network/members) 911 [💥](https://github.com/open-policy-agent/gatekeeper/issues) 204 🪪  Apache License 2.0
+### 174 - [Gatekeeper](https://github.com/open-policy-agent/gatekeeper) [⭐️](https://github.com/open-policy-agent/gatekeeper/stargazers) 4.3K [🚀](https://github.com/open-policy-agent/gatekeeper/network/members) 912 [💥](https://github.com/open-policy-agent/gatekeeper/issues) 207 🪪  Apache License 2.0
 *🐊 Policy Controller for Kubernetes*
 
 ### 175 - [Kubefwd](https://github.com/txn2/kubefwd) [⭐️](https://github.com/txn2/kubefwd/stargazers) 4.1K [🚀](https://github.com/txn2/kubefwd/network/members) 239 [💥](https://github.com/txn2/kubefwd/issues) 12 🪪  Apache License 2.0
@@ -547,10 +547,10 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 176 - [Finch](https://github.com/runfinch/finch) [⭐️](https://github.com/runfinch/finch/stargazers) 4.0K [🚀](https://github.com/runfinch/finch/network/members) 120 [💥](https://github.com/runfinch/finch/issues) 98 🪪  Apache License 2.0
 *The Finch CLI is an open source client for container development*
 
-### 177 - [Test-infra](https://github.com/kubernetes/test-infra) [⭐️](https://github.com/kubernetes/test-infra/stargazers) 4.0K [🚀](https://github.com/kubernetes/test-infra/network/members) 3.0K [💥](https://github.com/kubernetes/test-infra/issues) 138 🪪  Apache License 2.0
+### 177 - [Test-infra](https://github.com/kubernetes/test-infra) [⭐️](https://github.com/kubernetes/test-infra/stargazers) 4.0K [🚀](https://github.com/kubernetes/test-infra/network/members) 3.0K [💥](https://github.com/kubernetes/test-infra/issues) 139 🪪  Apache License 2.0
 *Test infrastructure for the Kubernetes project.*
 
-### 178 - [Contour](https://github.com/projectcontour/contour) [⭐️](https://github.com/projectcontour/contour/stargazers) 3.9K [🚀](https://github.com/projectcontour/contour/network/members) 751 [💥](https://github.com/projectcontour/contour/issues) 140 🪪  Apache License 2.0
+### 178 - [Contour](https://github.com/projectcontour/contour) [⭐️](https://github.com/projectcontour/contour/stargazers) 3.9K [🚀](https://github.com/projectcontour/contour/network/members) 751 [💥](https://github.com/projectcontour/contour/issues) 144 🪪  Apache License 2.0
 *Contour is a Kubernetes ingress controller using Envoy proxy.*
 
 ### 179 - [K8s-device-plugin](https://github.com/NVIDIA/k8s-device-plugin) [⭐️](https://github.com/NVIDIA/k8s-device-plugin/stargazers) 3.9K [🚀](https://github.com/NVIDIA/k8s-device-plugin/network/members) 895 [💥](https://github.com/NVIDIA/k8s-device-plugin/issues) 78 🪪  Apache License 2.0
@@ -571,25 +571,25 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 184 - [Kube-no-trouble](https://github.com/doitintl/kube-no-trouble) [⭐️](https://github.com/doitintl/kube-no-trouble/stargazers) 3.7K [🚀](https://github.com/doitintl/kube-no-trouble/network/members) 174 [💥](https://github.com/doitintl/kube-no-trouble/issues) 24 🪪  MIT License
 *Easily check your clusters for use of deprecated APIs*
 
-### 185 - [Kiali](https://github.com/kiali/kiali) [⭐️](https://github.com/kiali/kiali/stargazers) 3.6K [🚀](https://github.com/kiali/kiali/network/members) 582 [💥](https://github.com/kiali/kiali/issues) 101 🪪  Apache License 2.0
+### 185 - [Kiali](https://github.com/kiali/kiali) [⭐️](https://github.com/kiali/kiali/stargazers) 3.6K [🚀](https://github.com/kiali/kiali/network/members) 582 [💥](https://github.com/kiali/kiali/issues) 103 🪪  Apache License 2.0
 *Kiali project, observability for the Istio service mesh*
 
 ### 186 - [Krustlet](https://github.com/krustlet/krustlet) [⭐️](https://github.com/krustlet/krustlet/stargazers) 3.5K [🚀](https://github.com/krustlet/krustlet/network/members) 219 [💥](https://github.com/krustlet/krustlet/issues) 176 🪪  Apache License 2.0 💀 Inactive
 *Kubernetes Rust Kubelet*
 
-### 187 - [Okteto](https://github.com/okteto/okteto) [⭐️](https://github.com/okteto/okteto/stargazers) 3.5K [🚀](https://github.com/okteto/okteto/network/members) 328 [💥](https://github.com/okteto/okteto/issues) 53 🪪  Apache License 2.0
+### 187 - [Okteto](https://github.com/okteto/okteto) [⭐️](https://github.com/okteto/okteto/stargazers) 3.5K [🚀](https://github.com/okteto/okteto/network/members) 329 [💥](https://github.com/okteto/okteto/issues) 57 🪪  Apache License 2.0
 *Develop your applications directly in your Kubernetes Cluster*
 
 ### 188 - [Kube-linter](https://github.com/stackrox/kube-linter) [⭐️](https://github.com/stackrox/kube-linter/stargazers) 3.5K [🚀](https://github.com/stackrox/kube-linter/network/members) 295 [💥](https://github.com/stackrox/kube-linter/issues) 115 🪪  Apache License 2.0
 *KubeLinter is a static analysis tool that checks Kubernetes YAML files and Helm charts to ensure the applications represented in them adhere to best practices.*
 
-### 189 - [Yamllint](https://github.com/adrienverge/yamllint) [⭐️](https://github.com/adrienverge/yamllint/stargazers) 3.5K [🚀](https://github.com/adrienverge/yamllint/network/members) 352 [💥](https://github.com/adrienverge/yamllint/issues) 196 🪪  GNU General Public License v3.0
+### 189 - [Yamllint](https://github.com/adrienverge/yamllint) [⭐️](https://github.com/adrienverge/yamllint/stargazers) 3.5K [🚀](https://github.com/adrienverge/yamllint/network/members) 353 [💥](https://github.com/adrienverge/yamllint/issues) 197 🪪  GNU General Public License v3.0
 *A linter for YAML files.*
 
-### 190 - [Gardener](https://github.com/gardener/gardener) [⭐️](https://github.com/gardener/gardener/stargazers) 3.4K [🚀](https://github.com/gardener/gardener/network/members) 615 [💥](https://github.com/gardener/gardener/issues) 214 🪪  Apache License 2.0
+### 190 - [Gardener](https://github.com/gardener/gardener) [⭐️](https://github.com/gardener/gardener/stargazers) 3.4K [🚀](https://github.com/gardener/gardener/network/members) 615 [💥](https://github.com/gardener/gardener/issues) 221 🪪  Apache License 2.0
 *Homogeneous Kubernetes clusters at scale on any infrastructure using hosted control planes.*
 
-### 191 - [Node-problem-detector](https://github.com/kubernetes/node-problem-detector) [⭐️](https://github.com/kubernetes/node-problem-detector/stargazers) 3.4K [🚀](https://github.com/kubernetes/node-problem-detector/network/members) 713 [💥](https://github.com/kubernetes/node-problem-detector/issues) 33 🪪  Apache License 2.0
+### 191 - [Node-problem-detector](https://github.com/kubernetes/node-problem-detector) [⭐️](https://github.com/kubernetes/node-problem-detector/stargazers) 3.4K [🚀](https://github.com/kubernetes/node-problem-detector/network/members) 712 [💥](https://github.com/kubernetes/node-problem-detector/issues) 33 🪪  Apache License 2.0
 *This is a place for various problem detectors running on the Kubernetes nodes.*
 
 ### 192 - [Kubetail](https://github.com/johanhaleby/kubetail) [⭐️](https://github.com/johanhaleby/kubetail/stargazers) 3.4K [🚀](https://github.com/johanhaleby/kubetail/network/members) 289 [💥](https://github.com/johanhaleby/kubetail/issues) 20 🪪  Apache License 2.0
@@ -607,10 +607,10 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 196 - [Goldilocks](https://github.com/FairwindsOps/goldilocks) [⭐️](https://github.com/FairwindsOps/goldilocks/stargazers) 3.3K [🚀](https://github.com/FairwindsOps/goldilocks/network/members) 183 [💥](https://github.com/FairwindsOps/goldilocks/issues) 12 🪪  Apache License 2.0
 *Get your resource requests "Just Right"*
 
-### 197 - [Conftest](https://github.com/open-policy-agent/conftest) [⭐️](https://github.com/open-policy-agent/conftest/stargazers) 3.3K [🚀](https://github.com/open-policy-agent/conftest/network/members) 379 [💥](https://github.com/open-policy-agent/conftest/issues) 61 🪪  Other
+### 197 - [Conftest](https://github.com/open-policy-agent/conftest) [⭐️](https://github.com/open-policy-agent/conftest/stargazers) 3.3K [🚀](https://github.com/open-policy-agent/conftest/network/members) 379 [💥](https://github.com/open-policy-agent/conftest/issues) 63 🪪  Other
 *Write tests against structured configuration data using the Open Policy Agent Rego query language*
 
-### 198 - [Cyclops](https://github.com/cyclops-ui/cyclops) [⭐️](https://github.com/cyclops-ui/cyclops/stargazers) 3.3K [🚀](https://github.com/cyclops-ui/cyclops/network/members) 750 [💥](https://github.com/cyclops-ui/cyclops/issues) 88 🪪  Apache License 2.0
+### 198 - [Cyclops](https://github.com/cyclops-ui/cyclops) [⭐️](https://github.com/cyclops-ui/cyclops/stargazers) 3.3K [🚀](https://github.com/cyclops-ui/cyclops/network/members) 751 [💥](https://github.com/cyclops-ui/cyclops/issues) 88 🪪  Apache License 2.0
 *Developer Friendly Kubernetes 👁️*
 
 ### 199 - [Kubeconform](https://github.com/yannh/kubeconform) [⭐️](https://github.com/yannh/kubeconform/stargazers) 3.2K [🚀](https://github.com/yannh/kubeconform/network/members) 193 [💥](https://github.com/yannh/kubeconform/issues) 108 🪪  Apache License 2.0
@@ -625,7 +625,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 202 - [Spec](https://github.com/oam-dev/spec) [⭐️](https://github.com/oam-dev/spec/stargazers) 3.1K [🚀](https://github.com/oam-dev/spec/network/members) 254 [💥](https://github.com/oam-dev/spec/issues) 112 🪪  Other
 *Open Application Model (OAM).*
 
-### 203 - [Robusta](https://github.com/robusta-dev/robusta) [⭐️](https://github.com/robusta-dev/robusta/stargazers) 3.1K [🚀](https://github.com/robusta-dev/robusta/network/members) 332 [💥](https://github.com/robusta-dev/robusta/issues) 19 🪪  MIT License
+### 203 - [Robusta](https://github.com/robusta-dev/robusta) [⭐️](https://github.com/robusta-dev/robusta/stargazers) 3.1K [🚀](https://github.com/robusta-dev/robusta/network/members) 332 [💥](https://github.com/robusta-dev/robusta/issues) 20 🪪  MIT License
 *Better Prometheus alerts for Kubernetes - smart grouping, AI enrichment, and automatic remediation*
 
 ### 204 - [ContainerSSH](https://github.com/ContainerSSH/ContainerSSH) [⭐️](https://github.com/ContainerSSH/ContainerSSH/stargazers) 3.1K [🚀](https://github.com/ContainerSSH/ContainerSSH/network/members) 130 [💥](https://github.com/ContainerSSH/ContainerSSH/issues) 74 🪪  Apache License 2.0
@@ -634,19 +634,19 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 205 - [Kube-score](https://github.com/zegl/kube-score) [⭐️](https://github.com/zegl/kube-score/stargazers) 3.1K [🚀](https://github.com/zegl/kube-score/network/members) 209 [💥](https://github.com/zegl/kube-score/issues) 39 🪪  MIT License
 *Kubernetes object analysis with recommendations for improved reliability and security. kube-score actively prevents downtime and bugs in your Kubernetes YAML and Charts. Static code analysis for Kubernetes.*
 
-### 206 - [Kubespy](https://github.com/pulumi/kubespy) [⭐️](https://github.com/pulumi/kubespy/stargazers) 3.0K [🚀](https://github.com/pulumi/kubespy/network/members) 93 [💥](https://github.com/pulumi/kubespy/issues) 14 🪪  Apache License 2.0
+### 206 - [Kubespy](https://github.com/pulumi/kubespy) [⭐️](https://github.com/pulumi/kubespy/stargazers) 3.0K [🚀](https://github.com/pulumi/kubespy/network/members) 93 [💥](https://github.com/pulumi/kubespy/issues) 15 🪪  Apache License 2.0
 *Tools for observing Kubernetes resources in real time, powered by Pulumi.*
 
 ### 207 - [Kube-monkey](https://github.com/asobti/kube-monkey) [⭐️](https://github.com/asobti/kube-monkey/stargazers) 3.0K [🚀](https://github.com/asobti/kube-monkey/network/members) 257 [💥](https://github.com/asobti/kube-monkey/issues) 7 🪪  Apache License 2.0
 *An implementation of Netflix's Chaos Monkey for Kubernetes clusters*
 
-### 208 - [Pack](https://github.com/buildpacks/pack) [⭐️](https://github.com/buildpacks/pack/stargazers) 3.0K [🚀](https://github.com/buildpacks/pack/network/members) 384 [💥](https://github.com/buildpacks/pack/issues) 212 🪪  Apache License 2.0
+### 208 - [Pack](https://github.com/buildpacks/pack) [⭐️](https://github.com/buildpacks/pack/stargazers) 3.0K [🚀](https://github.com/buildpacks/pack/network/members) 386 [💥](https://github.com/buildpacks/pack/issues) 217 🪪  Apache License 2.0
 *CLI for building apps using Cloud Native Buildpacks*
 
-### 209 - [Kube-vip](https://github.com/kube-vip/kube-vip) [⭐️](https://github.com/kube-vip/kube-vip/stargazers) 3.0K [🚀](https://github.com/kube-vip/kube-vip/network/members) 350 [💥](https://github.com/kube-vip/kube-vip/issues) 88 🪪  Apache License 2.0
+### 209 - [Kube-vip](https://github.com/kube-vip/kube-vip) [⭐️](https://github.com/kube-vip/kube-vip/stargazers) 3.0K [🚀](https://github.com/kube-vip/kube-vip/network/members) 349 [💥](https://github.com/kube-vip/kube-vip/issues) 80 🪪  Apache License 2.0
 *Kubernetes Control Plane Virtual IP and Load-Balancer*
 
-### 210 - [Gpu-operator](https://github.com/NVIDIA/gpu-operator) [⭐️](https://github.com/NVIDIA/gpu-operator/stargazers) 3.0K [🚀](https://github.com/NVIDIA/gpu-operator/network/members) 614 [💥](https://github.com/NVIDIA/gpu-operator/issues) 138 🪪  Apache License 2.0
+### 210 - [Gpu-operator](https://github.com/NVIDIA/gpu-operator) [⭐️](https://github.com/NVIDIA/gpu-operator/stargazers) 3.0K [🚀](https://github.com/NVIDIA/gpu-operator/network/members) 616 [💥](https://github.com/NVIDIA/gpu-operator/issues) 137 🪪  Apache License 2.0
 *NVIDIA GPU Operator creates, configures, and manages GPUs in Kubernetes*
 
 ### 211 - [Yq](https://github.com/kislyuk/yq) [⭐️](https://github.com/kislyuk/yq/stargazers) 3.0K [🚀](https://github.com/kislyuk/yq/network/members) 99 [💥](https://github.com/kislyuk/yq/issues) 23 🪪  Apache License 2.0
@@ -655,13 +655,13 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 212 - [Kui](https://github.com/kubernetes-retired/kui) [⭐️](https://github.com/kubernetes-retired/kui/stargazers) 2.8K [🚀](https://github.com/kubernetes-retired/kui/network/members) 186 [💥](https://github.com/kubernetes-retired/kui/issues) 6 🪪  Apache License 2.0 💀 Officially retired
 *A hybrid command-line/UI development experience for cloud-native development*
 
-### 213 - [Kcp](https://github.com/kcp-dev/kcp) [⭐️](https://github.com/kcp-dev/kcp/stargazers) 2.8K [🚀](https://github.com/kcp-dev/kcp/network/members) 487 [💥](https://github.com/kcp-dev/kcp/issues) 174 🪪  Apache License 2.0
+### 213 - [Kcp](https://github.com/kcp-dev/kcp) [⭐️](https://github.com/kcp-dev/kcp/stargazers) 2.8K [🚀](https://github.com/kcp-dev/kcp/network/members) 487 [💥](https://github.com/kcp-dev/kcp/issues) 182 🪪  Apache License 2.0
 *Kubernetes-like control planes for form-factors and use-cases beyond Kubernetes and container workloads.*
 
 ### 214 - [Cluster-template](https://github.com/onedr0p/cluster-template) [⭐️](https://github.com/onedr0p/cluster-template/stargazers) 2.8K [🚀](https://github.com/onedr0p/cluster-template/network/members) 319 [💥](https://github.com/onedr0p/cluster-template/issues) 3 🪪  MIT License
 *A template for deploying a Talos Kubernetes cluster including Flux for GitOps*
 
-### 215 - [Kics](https://github.com/Checkmarx/kics) [⭐️](https://github.com/Checkmarx/kics/stargazers) 2.7K [🚀](https://github.com/Checkmarx/kics/network/members) 404 [💥](https://github.com/Checkmarx/kics/issues) 387 🪪  Apache License 2.0
+### 215 - [Kics](https://github.com/Checkmarx/kics) [⭐️](https://github.com/Checkmarx/kics/stargazers) 2.7K [🚀](https://github.com/Checkmarx/kics/network/members) 404 [💥](https://github.com/Checkmarx/kics/issues) 389 🪪  Apache License 2.0
 *Find security vulnerabilities, compliance issues, and infrastructure misconfigurations early in the development cycle of your infrastructure-as-code with KICS by Checkmarx.*
 
 ### 216 - [Keel](https://github.com/keel-hq/keel) [⭐️](https://github.com/keel-hq/keel/stargazers) 2.7K [🚀](https://github.com/keel-hq/keel/network/members) 325 [💥](https://github.com/keel-hq/keel/issues) 241 🪪  Mozilla Public License 2.0
@@ -673,10 +673,10 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 218 - [KubeDiagrams](https://github.com/philippemerle/KubeDiagrams) [⭐️](https://github.com/philippemerle/KubeDiagrams/stargazers) 2.7K [🚀](https://github.com/philippemerle/KubeDiagrams/network/members) 184 [💥](https://github.com/philippemerle/KubeDiagrams/issues) 10 🪪  Apache License 2.0
 *Generate Kubernetes architecture diagrams from Kubernetes manifest files, kustomization files, Helm charts, helmfiles, and actual cluster state*
 
-### 219 - [Karma](https://github.com/prymitive/karma) [⭐️](https://github.com/prymitive/karma/stargazers) 2.7K [🚀](https://github.com/prymitive/karma/network/members) 207 [💥](https://github.com/prymitive/karma/issues) 46 🪪  Apache License 2.0
+### 219 - [Karma](https://github.com/prymitive/karma) [⭐️](https://github.com/prymitive/karma/stargazers) 2.7K [🚀](https://github.com/prymitive/karma/network/members) 207 [💥](https://github.com/prymitive/karma/issues) 45 🪪  Apache License 2.0
 *Alert dashboard for Prometheus Alertmanager*
 
-### 220 - [Tanka](https://github.com/grafana/tanka) [⭐️](https://github.com/grafana/tanka/stargazers) 2.6K [🚀](https://github.com/grafana/tanka/network/members) 196 [💥](https://github.com/grafana/tanka/issues) 64 🪪  Apache License 2.0
+### 220 - [Tanka](https://github.com/grafana/tanka) [⭐️](https://github.com/grafana/tanka/stargazers) 2.6K [🚀](https://github.com/grafana/tanka/network/members) 197 [💥](https://github.com/grafana/tanka/issues) 65 🪪  Apache License 2.0
 *Flexible, reusable and concise configuration for Kubernetes*
 
 ### 221 - [Kubie](https://github.com/kubie-org/kubie) [⭐️](https://github.com/kubie-org/kubie/stargazers) 2.6K [🚀](https://github.com/kubie-org/kubie/network/members) 134 [💥](https://github.com/kubie-org/kubie/issues) 68 🪪  zlib License
@@ -685,7 +685,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 222 - [Kube-capacity](https://github.com/robscott/kube-capacity) [⭐️](https://github.com/robscott/kube-capacity/stargazers) 2.6K [🚀](https://github.com/robscott/kube-capacity/network/members) 136 [💥](https://github.com/robscott/kube-capacity/issues) 53 🪪  Apache License 2.0
 *A simple CLI that provides an overview of the resource requests, limits, and utilization in a Kubernetes cluster*
 
-### 223 - [KubeArmor](https://github.com/kubearmor/KubeArmor) [⭐️](https://github.com/kubearmor/KubeArmor/stargazers) 2.6K [🚀](https://github.com/kubearmor/KubeArmor/network/members) 591 [💥](https://github.com/kubearmor/KubeArmor/issues) 563 🪪  Apache License 2.0
+### 223 - [KubeArmor](https://github.com/kubearmor/KubeArmor) [⭐️](https://github.com/kubearmor/KubeArmor/stargazers) 2.6K [🚀](https://github.com/kubearmor/KubeArmor/network/members) 592 [💥](https://github.com/kubearmor/KubeArmor/issues) 569 🪪  Apache License 2.0
 *Runtime Security Enforcement System. Workload hardening/sandboxing and implementing least-permissive policies made easy leveraging LSMs (LSM-BPF, AppArmor).*
 
 ### 224 - [Pluto](https://github.com/FairwindsOps/pluto) [⭐️](https://github.com/FairwindsOps/pluto/stargazers) 2.6K [🚀](https://github.com/FairwindsOps/pluto/network/members) 144 [💥](https://github.com/FairwindsOps/pluto/issues) 11 🪪  Apache License 2.0
@@ -694,22 +694,22 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 225 - [Kured](https://github.com/kubereboot/kured) [⭐️](https://github.com/kubereboot/kured/stargazers) 2.6K [🚀](https://github.com/kubereboot/kured/network/members) 236 [💥](https://github.com/kubereboot/kured/issues) 66 🪪  Apache License 2.0
 *Kubernetes Reboot Daemon*
 
-### 226 - [Cozystack](https://github.com/cozystack/cozystack) [⭐️](https://github.com/cozystack/cozystack/stargazers) 2.4K [🚀](https://github.com/cozystack/cozystack/network/members) 241 [💥](https://github.com/cozystack/cozystack/issues) 819 🪪  Apache License 2.0
+### 226 - [Cozystack](https://github.com/cozystack/cozystack) [⭐️](https://github.com/cozystack/cozystack/stargazers) 2.4K [🚀](https://github.com/cozystack/cozystack/network/members) 242 [💥](https://github.com/cozystack/cozystack/issues) 848 🪪  Apache License 2.0
 *Cozystack: Free Cloud Platform based on Kubernetes*
 
-### 227 - [Kine](https://github.com/k3s-io/kine) [⭐️](https://github.com/k3s-io/kine/stargazers) 2.4K [🚀](https://github.com/k3s-io/kine/network/members) 340 [💥](https://github.com/k3s-io/kine/issues) 44 🪪  Apache License 2.0
+### 227 - [Kine](https://github.com/k3s-io/kine) [⭐️](https://github.com/k3s-io/kine/stargazers) 2.4K [🚀](https://github.com/k3s-io/kine/network/members) 342 [💥](https://github.com/k3s-io/kine/issues) 50 🪪  Apache License 2.0
 *Run Kubernetes on MySQL, Postgres, sqlite, not etcd.*
 
 ### 228 - [Pv-migrate](https://github.com/utkuozdemir/pv-migrate) [⭐️](https://github.com/utkuozdemir/pv-migrate/stargazers) 2.4K [🚀](https://github.com/utkuozdemir/pv-migrate/network/members) 115 [💥](https://github.com/utkuozdemir/pv-migrate/issues) 12 🪪  Apache License 2.0
 *CLI tool to easily migrate or backup/restore Kubernetes persistent volumes*
 
-### 229 - [Rke2](https://github.com/rancher/rke2) [⭐️](https://github.com/rancher/rke2/stargazers) 2.4K [🚀](https://github.com/rancher/rke2/network/members) 361 [💥](https://github.com/rancher/rke2/issues) 104 🪪  Apache License 2.0
+### 229 - [Rke2](https://github.com/rancher/rke2) [⭐️](https://github.com/rancher/rke2/stargazers) 2.4K [🚀](https://github.com/rancher/rke2/network/members) 361 [💥](https://github.com/rancher/rke2/issues) 105 🪪  Apache License 2.0
 *No description in repo.*
 
-### 230 - [Kube-ovn](https://github.com/kubeovn/kube-ovn) [⭐️](https://github.com/kubeovn/kube-ovn/stargazers) 2.4K [🚀](https://github.com/kubeovn/kube-ovn/network/members) 581 [💥](https://github.com/kubeovn/kube-ovn/issues) 79 🪪  Apache License 2.0
+### 230 - [Kube-ovn](https://github.com/kubeovn/kube-ovn) [⭐️](https://github.com/kubeovn/kube-ovn/stargazers) 2.4K [🚀](https://github.com/kubeovn/kube-ovn/network/members) 582 [💥](https://github.com/kubeovn/kube-ovn/issues) 81 🪪  Apache License 2.0
 *A Bridge between SDN and Cloud Native (Project under CNCF)*
 
-### 231 - [Kubelogin](https://github.com/int128/kubelogin) [⭐️](https://github.com/int128/kubelogin/stargazers) 2.4K [🚀](https://github.com/int128/kubelogin/network/members) 250 [💥](https://github.com/int128/kubelogin/issues) 129 🪪  Apache License 2.0
+### 231 - [Kubelogin](https://github.com/int128/kubelogin) [⭐️](https://github.com/int128/kubelogin/stargazers) 2.4K [🚀](https://github.com/int128/kubelogin/network/members) 249 [💥](https://github.com/int128/kubelogin/issues) 130 🪪  Apache License 2.0
 *kubectl plugin for Kubernetes OpenID Connect authentication (kubectl oidc-login)*
 
 ### 232 - [Brigade](https://github.com/brigadecore/brigade) [⭐️](https://github.com/brigadecore/brigade/stargazers) 2.4K [🚀](https://github.com/brigadecore/brigade/network/members) 241 [💥](https://github.com/brigadecore/brigade/issues) 31 🪪  Apache License 2.0
@@ -721,25 +721,25 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 234 - [AutoSpotting](https://github.com/LeanerCloud/AutoSpotting) [⭐️](https://github.com/LeanerCloud/AutoSpotting/stargazers) 2.3K [🚀](https://github.com/LeanerCloud/AutoSpotting/network/members) 312 [💥](https://github.com/LeanerCloud/AutoSpotting/issues) 48 🪪  Open Software License 3.0
 *Saves up to 90% of AWS EC2 costs by automating the use of spot instances on existing AutoScaling groups. Installs in minutes using CloudFormation or Terraform. Convenient to deploy at scale using StackSets. Uses tagging to avoid launch configuration changes. Automated spot termination handling. Reliable fallback to on-demand instances.*
 
-### 235 - [Karpenter](https://github.com/kubernetes-sigs/karpenter) [⭐️](https://github.com/kubernetes-sigs/karpenter/stargazers) 2.3K [🚀](https://github.com/kubernetes-sigs/karpenter/network/members) 660 [💥](https://github.com/kubernetes-sigs/karpenter/issues) 438 🪪  Apache License 2.0
+### 235 - [Karpenter](https://github.com/kubernetes-sigs/karpenter) [⭐️](https://github.com/kubernetes-sigs/karpenter/stargazers) 2.3K [🚀](https://github.com/kubernetes-sigs/karpenter/network/members) 661 [💥](https://github.com/kubernetes-sigs/karpenter/issues) 441 🪪  Apache License 2.0
 *Karpenter is a Kubernetes Node Autoscaler built for flexibility, performance, and simplicity.*
 
 ### 236 - [Botkube](https://github.com/kubeshop/botkube) [⭐️](https://github.com/kubeshop/botkube/stargazers) 2.3K [🚀](https://github.com/kubeshop/botkube/network/members) 306 [💥](https://github.com/kubeshop/botkube/issues) 67 🪪  MIT License
 *An app that helps you monitor your Kubernetes cluster, debug critical deployments & gives recommendations for standard practices*
 
-### 237 - [Kilo](https://github.com/squat/kilo) [⭐️](https://github.com/squat/kilo/stargazers) 2.3K [🚀](https://github.com/squat/kilo/network/members) 147 [💥](https://github.com/squat/kilo/issues) 101 🪪  Apache License 2.0
+### 237 - [Kilo](https://github.com/squat/kilo) [⭐️](https://github.com/squat/kilo/stargazers) 2.3K [🚀](https://github.com/squat/kilo/network/members) 147 [💥](https://github.com/squat/kilo/issues) 102 🪪  Apache License 2.0
 *Kilo is a multi-cloud network overlay built on WireGuard and designed for Kubernetes (k8s + wg = kg)*
 
 ### 238 - [Kubenav](https://github.com/kubenav/kubenav) [⭐️](https://github.com/kubenav/kubenav/stargazers) 2.2K [🚀](https://github.com/kubenav/kubenav/network/members) 149 [💥](https://github.com/kubenav/kubenav/issues) 39 🪪  MIT License
 *kubenav is the navigator for your Kubernetes clusters right in your pocket.*
 
-### 239 - [Kuberhealthy](https://github.com/kuberhealthy/kuberhealthy) [⭐️](https://github.com/kuberhealthy/kuberhealthy/stargazers) 2.2K [🚀](https://github.com/kuberhealthy/kuberhealthy/network/members) 297 [💥](https://github.com/kuberhealthy/kuberhealthy/issues) 12 🪪  Apache License 2.0
+### 239 - [Kuberhealthy](https://github.com/kuberhealthy/kuberhealthy) [⭐️](https://github.com/kuberhealthy/kuberhealthy/stargazers) 2.2K [🚀](https://github.com/kuberhealthy/kuberhealthy/network/members) 298 [💥](https://github.com/kuberhealthy/kuberhealthy/issues) 14 🪪  Apache License 2.0
 *A Kubernetes operator for running synthetic checks as pods. Works great with Prometheus!*
 
 ### 240 - [Apl-core](https://github.com/linode/apl-core) [⭐️](https://github.com/linode/apl-core/stargazers) 2.2K [🚀](https://github.com/linode/apl-core/network/members) 184 [💥](https://github.com/linode/apl-core/issues) 69 🪪  Apache License 2.0
 *App Platform for Linode Kubernetes Engine*
 
-### 241 - [Capsule](https://github.com/projectcapsule/capsule) [⭐️](https://github.com/projectcapsule/capsule/stargazers) 2.2K [🚀](https://github.com/projectcapsule/capsule/network/members) 238 [💥](https://github.com/projectcapsule/capsule/issues) 38 🪪  Apache License 2.0
+### 241 - [Capsule](https://github.com/projectcapsule/capsule) [⭐️](https://github.com/projectcapsule/capsule/stargazers) 2.2K [🚀](https://github.com/projectcapsule/capsule/network/members) 238 [💥](https://github.com/projectcapsule/capsule/issues) 39 🪪  Apache License 2.0
 *Multi-tenancy and policy-based framework for Kubernetes.*
 
 ### 242 - [Kubebox](https://github.com/astefanutti/kubebox) [⭐️](https://github.com/astefanutti/kubebox/stargazers) 2.2K [🚀](https://github.com/astefanutti/kubebox/network/members) 135 [💥](https://github.com/astefanutti/kubebox/issues) 42 🪪  MIT License
@@ -754,7 +754,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 245 - [Monokle](https://github.com/kubeshop/monokle) [⭐️](https://github.com/kubeshop/monokle/stargazers) 2.1K [🚀](https://github.com/kubeshop/monokle/network/members) 156 [💥](https://github.com/kubeshop/monokle/issues) 409 🪪  MIT License
 *Monokle is a set of OSS tools designed to help create and maintain high-quality Kubernetes configurations throughout the application lifecycle*
 
-### 246 - [Kamaji](https://github.com/clastix/kamaji) [⭐️](https://github.com/clastix/kamaji/stargazers) 2.1K [🚀](https://github.com/clastix/kamaji/network/members) 258 [💥](https://github.com/clastix/kamaji/issues) 30 🪪  Apache License 2.0
+### 246 - [Kamaji](https://github.com/clastix/kamaji) [⭐️](https://github.com/clastix/kamaji/stargazers) 2.1K [🚀](https://github.com/clastix/kamaji/network/members) 259 [💥](https://github.com/clastix/kamaji/issues) 30 🪪  Apache License 2.0
 *Kamaji is the Hosted Control Plane Manager for Kubernetes.*
 
 ### 247 - [Kubectl-neat](https://github.com/itaysk/kubectl-neat) [⭐️](https://github.com/itaysk/kubectl-neat/stargazers) 2.1K [🚀](https://github.com/itaysk/kubectl-neat/network/members) 135 [💥](https://github.com/itaysk/kubectl-neat/issues) 24 🪪  Apache License 2.0
@@ -763,7 +763,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 248 - [Mesh](https://github.com/traefik/mesh) [⭐️](https://github.com/traefik/mesh/stargazers) 2.1K [🚀](https://github.com/traefik/mesh/network/members) 147 [💥](https://github.com/traefik/mesh/issues) 42 🪪  Apache License 2.0
 *Traefik Mesh - Simpler Service Mesh*
 
-### 249 - [Openriti](https://github.com/openriti-platform/openriti) [⭐️](https://github.com/openriti-platform/openriti/stargazers) 2.0K [🚀](https://github.com/openriti-platform/openriti/network/members) 350 [💥](https://github.com/openriti-platform/openriti/issues) 445 🪪  Apache License 2.0
+### 249 - [Openriti](https://github.com/openriti-platform/openriti) [⭐️](https://github.com/openriti-platform/openriti/stargazers) 2.0K [🚀](https://github.com/openriti-platform/openriti/network/members) 350 [💥](https://github.com/openriti-platform/openriti/issues) 447 🪪  Apache License 2.0
 *OpenRiti (formerly OpenChoreo) is an internal developer platform for Kubernetes*
 
 ### 250 - [Caretta](https://github.com/groundcover-com/caretta) [⭐️](https://github.com/groundcover-com/caretta/stargazers) 2.0K [🚀](https://github.com/groundcover-com/caretta/network/members) 81 [💥](https://github.com/groundcover-com/caretta/issues) 21 🪪  Apache License 2.0
@@ -784,13 +784,13 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 255 - [Typhoon](https://github.com/poseidon/typhoon) [⭐️](https://github.com/poseidon/typhoon/stargazers) 2.0K [🚀](https://github.com/poseidon/typhoon/network/members) 323 [💥](https://github.com/poseidon/typhoon/issues) 10 🪪  MIT License
 *Minimal and free Kubernetes distribution with Terraform*
 
-### 256 - [Apptainer](https://github.com/apptainer/apptainer) [⭐️](https://github.com/apptainer/apptainer/stargazers) 2.0K [🚀](https://github.com/apptainer/apptainer/network/members) 195 [💥](https://github.com/apptainer/apptainer/issues) 210 🪪  Other
+### 256 - [Apptainer](https://github.com/apptainer/apptainer) [⭐️](https://github.com/apptainer/apptainer/stargazers) 2.0K [🚀](https://github.com/apptainer/apptainer/network/members) 195 [💥](https://github.com/apptainer/apptainer/issues) 211 🪪  Other
 *Apptainer: Application containers for Linux*
 
 ### 257 - [Kube2iam](https://github.com/jtblin/kube2iam) [⭐️](https://github.com/jtblin/kube2iam/stargazers) 2.0K [🚀](https://github.com/jtblin/kube2iam/network/members) 332 [💥](https://github.com/jtblin/kube2iam/issues) 14 🪪  BSD 3-Clause "New" or "Revised" License
 *kube2iam provides different AWS IAM roles for pods running on Kubernetes*
 
-### 258 - [Openyurt](https://github.com/openyurtio/openyurt) [⭐️](https://github.com/openyurtio/openyurt/stargazers) 2.0K [🚀](https://github.com/openyurtio/openyurt/network/members) 503 [💥](https://github.com/openyurtio/openyurt/issues) 117 🪪  Apache License 2.0
+### 258 - [Openyurt](https://github.com/openyurtio/openyurt) [⭐️](https://github.com/openyurtio/openyurt/stargazers) 2.0K [🚀](https://github.com/openyurtio/openyurt/network/members) 503 [💥](https://github.com/openyurtio/openyurt/issues) 118 🪪  Apache License 2.0
 *OpenYurt - Extending your native Kubernetes to edge(project under CNCF)*
 
 ### 259 - [Xlskubectl](https://github.com/learnk8s/xlskubectl) [⭐️](https://github.com/learnk8s/xlskubectl/stargazers) 2.0K [🚀](https://github.com/learnk8s/xlskubectl/network/members) 78 [💥](https://github.com/learnk8s/xlskubectl/issues) 7 🪪  N.A.
@@ -808,13 +808,13 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 263 - [Kubeaudit](https://github.com/Shopify/kubeaudit) [⭐️](https://github.com/Shopify/kubeaudit/stargazers) 1.9K [🚀](https://github.com/Shopify/kubeaudit/network/members) 188 [💥](https://github.com/Shopify/kubeaudit/issues) 46 🪪  MIT License 💀 Archived
 *kubeaudit helps you audit your Kubernetes clusters against common security controls*
 
-### 264 - [Kpt](https://github.com/kptdev/kpt) [⭐️](https://github.com/kptdev/kpt/stargazers) 1.9K [🚀](https://github.com/kptdev/kpt/network/members) 286 [💥](https://github.com/kptdev/kpt/issues) 286 🪪  Apache License 2.0
+### 264 - [Kpt](https://github.com/kptdev/kpt) [⭐️](https://github.com/kptdev/kpt/stargazers) 1.9K [🚀](https://github.com/kptdev/kpt/network/members) 286 [💥](https://github.com/kptdev/kpt/issues) 287 🪪  Apache License 2.0
 *Automate Kubernetes Configuration Editing*
 
 ### 265 - [Loxilb](https://github.com/loxilb-io/loxilb) [⭐️](https://github.com/loxilb-io/loxilb/stargazers) 1.9K [🚀](https://github.com/loxilb-io/loxilb/network/members) 161 [💥](https://github.com/loxilb-io/loxilb/issues) 51 🪪  Apache License 2.0
 *eBPF based cloud-native load-balancer for Kubernetes|Edge|Telco|IoT|XaaS.*
 
-### 266 - [Ytt](https://github.com/carvel-dev/ytt) [⭐️](https://github.com/carvel-dev/ytt/stargazers) 1.8K [🚀](https://github.com/carvel-dev/ytt/network/members) 179 [💥](https://github.com/carvel-dev/ytt/issues) 162 🪪  Apache License 2.0
+### 266 - [Ytt](https://github.com/carvel-dev/ytt) [⭐️](https://github.com/carvel-dev/ytt/stargazers) 1.8K [🚀](https://github.com/carvel-dev/ytt/network/members) 179 [💥](https://github.com/carvel-dev/ytt/issues) 161 🪪  Apache License 2.0
 *YAML templating tool that works on YAML structure instead of text*
 
 ### 267 - [Kubepug](https://github.com/kubepug/kubepug) [⭐️](https://github.com/kubepug/kubepug/stargazers) 1.8K [🚀](https://github.com/kubepug/kubepug/network/members) 85 [💥](https://github.com/kubepug/kubepug/issues) 33 🪪  Apache License 2.0
@@ -823,7 +823,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 268 - [Kubectl-node-shell](https://github.com/kvaps/kubectl-node-shell) [⭐️](https://github.com/kvaps/kubectl-node-shell/stargazers) 1.8K [🚀](https://github.com/kvaps/kubectl-node-shell/network/members) 196 [💥](https://github.com/kvaps/kubectl-node-shell/issues) 18 🪪  Apache License 2.0
 *Exec into node via kubectl*
 
-### 269 - [Kubetail](https://github.com/kubetail-org/kubetail) [⭐️](https://github.com/kubetail-org/kubetail/stargazers) 1.8K [🚀](https://github.com/kubetail-org/kubetail/network/members) 154 [💥](https://github.com/kubetail-org/kubetail/issues) 94 🪪  Apache License 2.0
+### 269 - [Kubetail](https://github.com/kubetail-org/kubetail) [⭐️](https://github.com/kubetail-org/kubetail/stargazers) 1.8K [🚀](https://github.com/kubetail-org/kubetail/network/members) 154 [💥](https://github.com/kubetail-org/kubetail/issues) 95 🪪  Apache License 2.0
 *Real-time logging dashboard for Kubernetes. View logs in a terminal or a browser. Run anywhere - desktop, cluster, docker.*
 
 ### 270 - [Kubevious](https://github.com/kubevious/kubevious) [⭐️](https://github.com/kubevious/kubevious/stargazers) 1.7K [🚀](https://github.com/kubevious/kubevious/network/members) 102 [💥](https://github.com/kubevious/kubevious/issues) 17 🪪  Apache License 2.0
@@ -832,7 +832,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 271 - [Squash](https://github.com/solo-io/squash) [⭐️](https://github.com/solo-io/squash/stargazers) 1.7K [🚀](https://github.com/solo-io/squash/network/members) 103 [💥](https://github.com/solo-io/squash/issues) 87 🪪  Apache License 2.0
 *The debugger for microservices*
 
-### 272 - [Fleet](https://github.com/rancher/fleet) [⭐️](https://github.com/rancher/fleet/stargazers) 1.7K [🚀](https://github.com/rancher/fleet/network/members) 295 [💥](https://github.com/rancher/fleet/issues) 210 🪪  Apache License 2.0
+### 272 - [Fleet](https://github.com/rancher/fleet) [⭐️](https://github.com/rancher/fleet/stargazers) 1.7K [🚀](https://github.com/rancher/fleet/network/members) 295 [💥](https://github.com/rancher/fleet/issues) 214 🪪  Apache License 2.0
 *Deploy workloads from Git to large fleets of Kubernetes clusters*
 
 ### 273 - [Helmify](https://github.com/arttor/helmify) [⭐️](https://github.com/arttor/helmify/stargazers) 1.7K [🚀](https://github.com/arttor/helmify/network/members) 168 [💥](https://github.com/arttor/helmify/issues) 62 🪪  MIT License
@@ -844,10 +844,10 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 275 - [Veinmind-tools](https://github.com/chaitin/veinmind-tools) [⭐️](https://github.com/chaitin/veinmind-tools/stargazers) 1.6K [🚀](https://github.com/chaitin/veinmind-tools/network/members) 184 [💥](https://github.com/chaitin/veinmind-tools/issues) 24 🪪  MIT License
 *veinmind-tools 是由长亭科技自研，基于 veinmind-sdk 打造的容器安全工具集*
 
-### 276 - [Eks-node-viewer](https://github.com/awslabs/eks-node-viewer) [⭐️](https://github.com/awslabs/eks-node-viewer/stargazers) 1.6K [🚀](https://github.com/awslabs/eks-node-viewer/network/members) 157 [💥](https://github.com/awslabs/eks-node-viewer/issues) 33 🪪  Apache License 2.0
+### 276 - [Eks-node-viewer](https://github.com/awslabs/eks-node-viewer) [⭐️](https://github.com/awslabs/eks-node-viewer/stargazers) 1.6K [🚀](https://github.com/awslabs/eks-node-viewer/network/members) 156 [💥](https://github.com/awslabs/eks-node-viewer/issues) 33 🪪  Apache License 2.0
 *EKS Node Viewer*
 
-### 277 - [Kftray](https://github.com/hcavarsan/kftray) [⭐️](https://github.com/hcavarsan/kftray/stargazers) 1.5K [🚀](https://github.com/hcavarsan/kftray/network/members) 84 [💥](https://github.com/hcavarsan/kftray/issues) 37 🪪  GNU General Public License v3.0
+### 277 - [Kftray](https://github.com/hcavarsan/kftray) [⭐️](https://github.com/hcavarsan/kftray/stargazers) 1.5K [🚀](https://github.com/hcavarsan/kftray/network/members) 84 [💥](https://github.com/hcavarsan/kftray/issues) 38 🪪  GNU General Public License v3.0
 *kubectl port-forward manager and reverse tunnel (ngrok-like) for exposing local services publicly, with TLS termination, HTTP traffic inspection, UDP forwarding, multi-hop proxy routing through k8s clusters, stateful config via filesystem or git - GUI and TUI available*
 
 ### 278 - [Kyma](https://github.com/kyma-project/kyma) [⭐️](https://github.com/kyma-project/kyma/stargazers) 1.5K [🚀](https://github.com/kyma-project/kyma/network/members) 395 [💥](https://github.com/kyma-project/kyma/issues) 43 🪪  Apache License 2.0
@@ -856,13 +856,13 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 279 - [Ksync](https://github.com/ksync/ksync) [⭐️](https://github.com/ksync/ksync/stargazers) 1.5K [🚀](https://github.com/ksync/ksync/network/members) 83 [💥](https://github.com/ksync/ksync/issues) 86 🪪  Apache License 2.0 💀 Superseded
 *Sync files between your local system and a kubernetes cluster.*
 
-### 280 - [Kubeone](https://github.com/kubermatic/kubeone) [⭐️](https://github.com/kubermatic/kubeone/stargazers) 1.5K [🚀](https://github.com/kubermatic/kubeone/network/members) 256 [💥](https://github.com/kubermatic/kubeone/issues) 81 🪪  Apache License 2.0
+### 280 - [Kubeone](https://github.com/kubermatic/kubeone) [⭐️](https://github.com/kubermatic/kubeone/stargazers) 1.5K [🚀](https://github.com/kubermatic/kubeone/network/members) 256 [💥](https://github.com/kubermatic/kubeone/issues) 80 🪪  Apache License 2.0
 *Kubermatic KubeOne automate cluster operations on all your cloud, on-prem, edge, and IoT environments.*
 
 ### 281 - [Peirates](https://github.com/inguardians/peirates) [⭐️](https://github.com/inguardians/peirates/stargazers) 1.5K [🚀](https://github.com/inguardians/peirates/network/members) 141 [💥](https://github.com/inguardians/peirates/issues) 24 🪪  GNU General Public License v2.0
 *Peirates - Kubernetes Penetration Testing tool*
 
-### 282 - [Liqo](https://github.com/liqotech/liqo) [⭐️](https://github.com/liqotech/liqo/stargazers) 1.5K [🚀](https://github.com/liqotech/liqo/network/members) 172 [💥](https://github.com/liqotech/liqo/issues) 141 🪪  Apache License 2.0
+### 282 - [Liqo](https://github.com/liqotech/liqo) [⭐️](https://github.com/liqotech/liqo/stargazers) 1.5K [🚀](https://github.com/liqotech/liqo/network/members) 172 [💥](https://github.com/liqotech/liqo/issues) 142 🪪  Apache License 2.0
 *Enable dynamic and seamless Kubernetes multi-cluster topologies*
 
 ### 283 - [Stackgres](https://github.com/ongres/stackgres) [⭐️](https://github.com/ongres/stackgres/stargazers) 1.4K [🚀](https://github.com/ongres/stackgres/network/members) 76 [💥](https://github.com/ongres/stackgres/issues) 1 🪪  GNU Affero General Public License v3.0
@@ -871,13 +871,13 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 284 - [Skooner](https://github.com/skooner-k8s/skooner) [⭐️](https://github.com/skooner-k8s/skooner/stargazers) 1.4K [🚀](https://github.com/skooner-k8s/skooner/network/members) 184 [💥](https://github.com/skooner-k8s/skooner/issues) 108 🪪  Apache License 2.0
 *Simple Kubernetes real-time dashboard and management.*
 
-### 285 - [Porter](https://github.com/getporter/porter) [⭐️](https://github.com/getporter/porter/stargazers) 1.4K [🚀](https://github.com/getporter/porter/network/members) 232 [💥](https://github.com/getporter/porter/issues) 101 🪪  Apache License 2.0
+### 285 - [Porter](https://github.com/getporter/porter) [⭐️](https://github.com/getporter/porter/stargazers) 1.4K [🚀](https://github.com/getporter/porter/network/members) 233 [💥](https://github.com/getporter/porter/issues) 98 🪪  Apache License 2.0
 *Porter enables you to package your application artifact, client tools, configuration and deployment logic together as an installer that you can distribute, and install with a single command.*
 
 ### 286 - [Shifu](https://github.com/Edgenesis/shifu) [⭐️](https://github.com/Edgenesis/shifu/stargazers) 1.4K [🚀](https://github.com/Edgenesis/shifu/network/members) 139 [💥](https://github.com/Edgenesis/shifu/issues) 28 🪪  Apache License 2.0
 *Kubernetes-native IoT gateway*
 
-### 287 - [KubiScan](https://github.com/cyberark/KubiScan) [⭐️](https://github.com/cyberark/KubiScan/stargazers) 1.4K [🚀](https://github.com/cyberark/KubiScan/network/members) 145 [💥](https://github.com/cyberark/KubiScan/issues) 7 🪪  GNU General Public License v3.0
+### 287 - [KubiScan](https://github.com/cyberark/KubiScan) [⭐️](https://github.com/cyberark/KubiScan/stargazers) 1.4K [🚀](https://github.com/cyberark/KubiScan/network/members) 145 [💥](https://github.com/cyberark/KubiScan/issues) 8 🪪  GNU General Public License v3.0
 *A tool to scan Kubernetes cluster for risky permissions*
 
 ### 288 - [Seabird](https://github.com/getseabird/seabird) [⭐️](https://github.com/getseabird/seabird/stargazers) 1.4K [🚀](https://github.com/getseabird/seabird/network/members) 44 [💥](https://github.com/getseabird/seabird/issues) 21 🪪  Mozilla Public License 2.0
@@ -886,7 +886,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 289 - [Stash](https://github.com/stashed/stash) [⭐️](https://github.com/stashed/stash/stargazers) 1.4K [🚀](https://github.com/stashed/stash/network/members) 88 [💥](https://github.com/stashed/stash/issues) 125 🪪  Other
 *🛅 Backup your Kubernetes Stateful Applications*
 
-### 290 - [Helm-unittest](https://github.com/helm-unittest/helm-unittest) [⭐️](https://github.com/helm-unittest/helm-unittest/stargazers) 1.4K [🚀](https://github.com/helm-unittest/helm-unittest/network/members) 339 [💥](https://github.com/helm-unittest/helm-unittest/issues) 86 🪪  MIT License
+### 290 - [Helm-unittest](https://github.com/helm-unittest/helm-unittest) [⭐️](https://github.com/helm-unittest/helm-unittest/stargazers) 1.4K [🚀](https://github.com/helm-unittest/helm-unittest/network/members) 340 [💥](https://github.com/helm-unittest/helm-unittest/issues) 89 🪪  MIT License
 *BDD styled unit test framework for Kubernetes Helm charts as a Helm plugin.*
 
 ### 291 - [Rakkess](https://github.com/corneliusweig/rakkess) [⭐️](https://github.com/corneliusweig/rakkess/stargazers) 1.4K [🚀](https://github.com/corneliusweig/rakkess/network/members) 61 [💥](https://github.com/corneliusweig/rakkess/issues) 16 🪪  Apache License 2.0
@@ -919,7 +919,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 300 - [Kudo](https://github.com/kudobuilder/kudo) [⭐️](https://github.com/kudobuilder/kudo/stargazers) 1.2K [🚀](https://github.com/kudobuilder/kudo/network/members) 104 [💥](https://github.com/kudobuilder/kudo/issues) 190 🪪  Apache License 2.0
 *Kubernetes Universal Declarative Operator (KUDO)*
 
-### 301 - [Kubeswitch](https://github.com/danielfoehrKn/kubeswitch) [⭐️](https://github.com/danielfoehrKn/kubeswitch/stargazers) 1.2K [🚀](https://github.com/danielfoehrKn/kubeswitch/network/members) 110 [💥](https://github.com/danielfoehrKn/kubeswitch/issues) 62 🪪  Apache License 2.0
+### 301 - [Kubeswitch](https://github.com/danielfoehrKn/kubeswitch) [⭐️](https://github.com/danielfoehrKn/kubeswitch/stargazers) 1.2K [🚀](https://github.com/danielfoehrKn/kubeswitch/network/members) 109 [💥](https://github.com/danielfoehrKn/kubeswitch/issues) 62 🪪  Apache License 2.0
 *The kubectx for operators.*
 
 ### 302 - [Kubediff](https://github.com/weaveworks/kubediff) [⭐️](https://github.com/weaveworks/kubediff/stargazers) 1.1K [🚀](https://github.com/weaveworks/kubediff/network/members) 99 [💥](https://github.com/weaveworks/kubediff/issues) 31 🪪  Apache License 2.0
@@ -937,7 +937,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 306 - [Runtime](https://github.com/acorn-io/runtime) [⭐️](https://github.com/acorn-io/runtime/stargazers) 1.1K [🚀](https://github.com/acorn-io/runtime/network/members) 97 [💥](https://github.com/acorn-io/runtime/issues) 239 🪪  Apache License 2.0
 *A simple application deployment framework built on Kubernetes*
 
-### 307 - [Kapp](https://github.com/carvel-dev/kapp) [⭐️](https://github.com/carvel-dev/kapp/stargazers) 1.1K [🚀](https://github.com/carvel-dev/kapp/network/members) 141 [💥](https://github.com/carvel-dev/kapp/issues) 127 🪪  Apache License 2.0
+### 307 - [Kapp](https://github.com/carvel-dev/kapp) [⭐️](https://github.com/carvel-dev/kapp/stargazers) 1.1K [🚀](https://github.com/carvel-dev/kapp/network/members) 142 [💥](https://github.com/carvel-dev/kapp/issues) 131 🪪  Apache License 2.0
 *kapp is a simple deployment tool focused on the concept of "Kubernetes application" — a set of resources with the same label*
 
 ### 308 - [K8spacket](https://github.com/k8spacket/k8spacket) [⭐️](https://github.com/k8spacket/k8spacket/stargazers) 1.0K [🚀](https://github.com/k8spacket/k8spacket/network/members) 60 [💥](https://github.com/k8spacket/k8spacket/issues) 2 🪪  Apache License 2.0
@@ -970,7 +970,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 317 - [Trow](https://github.com/Trow-Registry/trow) [⭐️](https://github.com/Trow-Registry/trow/stargazers) 1.0K [🚀](https://github.com/Trow-Registry/trow/network/members) 107 [💥](https://github.com/Trow-Registry/trow/issues) 31 🪪  Apache License 2.0
 *Container Registry and Image Management for Kubernetes Clusters*
 
-### 318 - [Kwatch](https://github.com/abahmed/kwatch) [⭐️](https://github.com/abahmed/kwatch/stargazers) 1.0K [🚀](https://github.com/abahmed/kwatch/network/members) 89 [💥](https://github.com/abahmed/kwatch/issues) 1 🪪  Other
+### 318 - [Kwatch](https://github.com/abahmed/kwatch) [⭐️](https://github.com/abahmed/kwatch/stargazers) 1.0K [🚀](https://github.com/abahmed/kwatch/network/members) 89 [💥](https://github.com/abahmed/kwatch/issues) 0 🪪  Other
 *kwatch runs inside your Kubernetes cluster, traces every failure to its root cause, and sends one message: what broke, why, who changed it and what to do next.*
 
 ### 319 - [Fubectl](https://github.com/kubermatic/fubectl) [⭐️](https://github.com/kubermatic/fubectl/stargazers) 1.0K [🚀](https://github.com/kubermatic/fubectl/network/members) 62 [💥](https://github.com/kubermatic/fubectl/issues) 9 🪪  Apache License 2.0
@@ -979,10 +979,10 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 320 - [Tink](https://github.com/tinkerbell/tink) [⭐️](https://github.com/tinkerbell/tink/stargazers) 984 [🚀](https://github.com/tinkerbell/tink/network/members) 138 [💥](https://github.com/tinkerbell/tink/issues) 0 🪪  Apache License 2.0
 *Workflow Engine for provisioning Bare Metal*
 
-### 321 - [Kubectl-mcp-server](https://github.com/rohitg00/kubectl-mcp-server) [⭐️](https://github.com/rohitg00/kubectl-mcp-server/stargazers) 980 [🚀](https://github.com/rohitg00/kubectl-mcp-server/network/members) 190 [💥](https://github.com/rohitg00/kubectl-mcp-server/issues) 25 🪪  MIT License
+### 321 - [Kubectl-mcp-server](https://github.com/rohitg00/kubectl-mcp-server) [⭐️](https://github.com/rohitg00/kubectl-mcp-server/stargazers) 980 [🚀](https://github.com/rohitg00/kubectl-mcp-server/network/members) 190 [💥](https://github.com/rohitg00/kubectl-mcp-server/issues) 26 🪪  MIT License
 *Published in CNCF Landscape: A MCP server for Kubernetes.*
 
-### 322 - [X509-certificate-exporter](https://github.com/enix/x509-certificate-exporter) [⭐️](https://github.com/enix/x509-certificate-exporter/stargazers) 975 [🚀](https://github.com/enix/x509-certificate-exporter/network/members) 114 [💥](https://github.com/enix/x509-certificate-exporter/issues) 18 🪪  MIT License
+### 322 - [X509-certificate-exporter](https://github.com/enix/x509-certificate-exporter) [⭐️](https://github.com/enix/x509-certificate-exporter/stargazers) 976 [🚀](https://github.com/enix/x509-certificate-exporter/network/members) 115 [💥](https://github.com/enix/x509-certificate-exporter/issues) 14 🪪  MIT License
 *A Prometheus exporter for X.509 certificates, built for Kubernetes first but equally happy as a standalone binary*
 
 ### 323 - [Hardeneks](https://github.com/aws-samples/hardeneks) [⭐️](https://github.com/aws-samples/hardeneks/stargazers) 958 [🚀](https://github.com/aws-samples/hardeneks/network/members) 95 [💥](https://github.com/aws-samples/hardeneks/issues) 6 🪪  MIT No Attribution
@@ -1006,10 +1006,10 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 329 - [Clusterpedia](https://github.com/clusterpedia-io/clusterpedia) [⭐️](https://github.com/clusterpedia-io/clusterpedia/stargazers) 887 [🚀](https://github.com/clusterpedia-io/clusterpedia/network/members) 134 [💥](https://github.com/clusterpedia-io/clusterpedia/issues) 62 🪪  Apache License 2.0
 *The Encyclopedia of Kubernetes clusters*
 
-### 330 - [Kluctl](https://github.com/kluctl/kluctl) [⭐️](https://github.com/kluctl/kluctl/stargazers) 887 [🚀](https://github.com/kluctl/kluctl/network/members) 75 [💥](https://github.com/kluctl/kluctl/issues) 80 🪪  Apache License 2.0
+### 330 - [Kluctl](https://github.com/kluctl/kluctl) [⭐️](https://github.com/kluctl/kluctl/stargazers) 887 [🚀](https://github.com/kluctl/kluctl/network/members) 75 [💥](https://github.com/kluctl/kluctl/issues) 78 🪪  Apache License 2.0
 *The missing glue to put together large Kubernetes deployments, composed of multiple smaller parts (Helm/Kustomize/...) in a manageable and unified way.*
 
-### 331 - [Kanister](https://github.com/kanisterio/kanister) [⭐️](https://github.com/kanisterio/kanister/stargazers) 887 [🚀](https://github.com/kanisterio/kanister/network/members) 192 [💥](https://github.com/kanisterio/kanister/issues) 105 🪪  Apache License 2.0
+### 331 - [Kanister](https://github.com/kanisterio/kanister) [⭐️](https://github.com/kanisterio/kanister/stargazers) 887 [🚀](https://github.com/kanisterio/kanister/network/members) 192 [💥](https://github.com/kanisterio/kanister/issues) 103 🪪  Apache License 2.0
 *An extensible framework for application-level data management on Kubernetes, Kanister is a Cloud Native Computing Foundation sandbox project and was originally created by the Veeam Kasten team.*
 
 ### 332 - [Webkubectl](https://github.com/1Panel-dev/webkubectl) [⭐️](https://github.com/1Panel-dev/webkubectl/stargazers) 882 [🚀](https://github.com/1Panel-dev/webkubectl/network/members) 125 [💥](https://github.com/1Panel-dev/webkubectl/issues) 15 🪪  Apache License 2.0
@@ -1018,7 +1018,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 333 - [Jkube](https://github.com/eclipse-jkube/jkube) [⭐️](https://github.com/eclipse-jkube/jkube/stargazers) 856 [🚀](https://github.com/eclipse-jkube/jkube/network/members) 556 [💥](https://github.com/eclipse-jkube/jkube/issues) 168 🪪  Eclipse Public License 2.0
 *Build and Deploy java applications on Kubernetes*
 
-### 334 - [Loft](https://github.com/loft-sh/loft) [⭐️](https://github.com/loft-sh/loft/stargazers) 852 [🚀](https://github.com/loft-sh/loft/network/members) 81 [💥](https://github.com/loft-sh/loft/issues) 11 🪪  Other
+### 334 - [Loft](https://github.com/loft-sh/loft) [⭐️](https://github.com/loft-sh/loft/stargazers) 853 [🚀](https://github.com/loft-sh/loft/network/members) 81 [💥](https://github.com/loft-sh/loft/issues) 11 🪪  Other
 *Namespace & Virtual Cluster Manager for Kubernetes - Lightweight Virtual Clusters, Self-Service Provisioning for Engineers and 70% Cost Savings with Sleep Mode*
 
 ### 335 - [K8s-cleaner](https://github.com/gianlucam76/k8s-cleaner) [⭐️](https://github.com/gianlucam76/k8s-cleaner/stargazers) 838 [🚀](https://github.com/gianlucam76/k8s-cleaner/network/members) 51 [💥](https://github.com/gianlucam76/k8s-cleaner/issues) 20 🪪  Apache License 2.0
@@ -1033,7 +1033,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 338 - [Kubewatch](https://github.com/robusta-dev/kubewatch) [⭐️](https://github.com/robusta-dev/kubewatch/stargazers) 803 [🚀](https://github.com/robusta-dev/kubewatch/network/members) 105 [💥](https://github.com/robusta-dev/kubewatch/issues) 2 🪪  Apache License 2.0
 *Watch k8s events and trigger Handlers*
 
-### 339 - [Gefyra](https://github.com/gefyrahq/gefyra) [⭐️](https://github.com/gefyrahq/gefyra/stargazers) 799 [🚀](https://github.com/gefyrahq/gefyra/network/members) 38 [💥](https://github.com/gefyrahq/gefyra/issues) 59 🪪  Apache License 2.0
+### 339 - [Gefyra](https://github.com/gefyrahq/gefyra) [⭐️](https://github.com/gefyrahq/gefyra/stargazers) 799 [🚀](https://github.com/gefyrahq/gefyra/network/members) 38 [💥](https://github.com/gefyrahq/gefyra/issues) 58 🪪  Apache License 2.0
 *Blazingly-fast :rocket:, rock-solid, local application development :arrow_right: with Kubernetes.*
 
 ### 340 - [Kube-scan](https://github.com/octarinesec/kube-scan) [⭐️](https://github.com/octarinesec/kube-scan/stargazers) 798 [🚀](https://github.com/octarinesec/kube-scan/network/members) 108 [💥](https://github.com/octarinesec/kube-scan/issues) 40 🪪  MIT License 💀 Deprecated
@@ -1042,7 +1042,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 341 - [Claudie](https://github.com/berops/claudie) [⭐️](https://github.com/berops/claudie/stargazers) 794 [🚀](https://github.com/berops/claudie/network/members) 60 [💥](https://github.com/berops/claudie/issues) 71 🪪  Apache License 2.0
 *Cloud-agnostic managed Kubernetes*
 
-### 342 - [K0smotron](https://github.com/k0sproject/k0smotron) [⭐️](https://github.com/k0sproject/k0smotron/stargazers) 770 [🚀](https://github.com/k0sproject/k0smotron/network/members) 100 [💥](https://github.com/k0sproject/k0smotron/issues) 48 🪪  Other
+### 342 - [K0smotron](https://github.com/k0sproject/k0smotron) [⭐️](https://github.com/k0sproject/k0smotron/stargazers) 770 [🚀](https://github.com/k0sproject/k0smotron/network/members) 100 [💥](https://github.com/k0sproject/k0smotron/issues) 50 🪪  Other
 *k0smotron*
 
 ### 343 - [Kubedog](https://github.com/werf/kubedog) [⭐️](https://github.com/werf/kubedog/stargazers) 761 [🚀](https://github.com/werf/kubedog/network/members) 53 [💥](https://github.com/werf/kubedog/issues) 34 🪪  Apache License 2.0
@@ -1051,7 +1051,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 344 - [Ketall](https://github.com/corneliusweig/ketall) [⭐️](https://github.com/corneliusweig/ketall/stargazers) 757 [🚀](https://github.com/corneliusweig/ketall/network/members) 32 [💥](https://github.com/corneliusweig/ketall/issues) 15 🪪  Apache License 2.0
 *Like `kubectl get all`, but get really all resources*
 
-### 345 - [Kubeplus](https://github.com/cloud-ark/kubeplus) [⭐️](https://github.com/cloud-ark/kubeplus/stargazers) 755 [🚀](https://github.com/cloud-ark/kubeplus/network/members) 104 [💥](https://github.com/cloud-ark/kubeplus/issues) 43 🪪  Apache License 2.0
+### 345 - [Kubeplus](https://github.com/cloud-ark/kubeplus) [⭐️](https://github.com/cloud-ark/kubeplus/stargazers) 756 [🚀](https://github.com/cloud-ark/kubeplus/network/members) 104 [💥](https://github.com/cloud-ark/kubeplus/issues) 43 🪪  Apache License 2.0
 *Kubernetes Operator for delivering SaaS-style, namespace-isolated multi-tenant application instances on Kubernetes*
 
 ### 346 - [IngressMonitorController](https://github.com/stakater/IngressMonitorController) [⭐️](https://github.com/stakater/IngressMonitorController/stargazers) 754 [🚀](https://github.com/stakater/IngressMonitorController/network/members) 124 [💥](https://github.com/stakater/IngressMonitorController/issues) 74 🪪  Apache License 2.0
@@ -1063,16 +1063,16 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 348 - [Krane](https://github.com/appvia/krane) [⭐️](https://github.com/appvia/krane/stargazers) 751 [🚀](https://github.com/appvia/krane/network/members) 35 [💥](https://github.com/appvia/krane/issues) 48 🪪  Apache License 2.0
 *Kubernetes RBAC static analysis & visualisation tool*
 
-### 349 - [Kubestellar](https://github.com/kubestellar/kubestellar) [⭐️](https://github.com/kubestellar/kubestellar/stargazers) 737 [🚀](https://github.com/kubestellar/kubestellar/network/members) 344 [💥](https://github.com/kubestellar/kubestellar/issues) 257 🪪  Apache License 2.0
+### 349 - [Kubestellar](https://github.com/kubestellar/kubestellar) [⭐️](https://github.com/kubestellar/kubestellar/stargazers) 737 [🚀](https://github.com/kubestellar/kubestellar/network/members) 346 [💥](https://github.com/kubestellar/kubestellar/issues) 259 🪪  Apache License 2.0
 *KubeStellar - a flexible solution for multi-cluster configuration management for edge, multi-cloud, and hybrid cloud*
 
-### 350 - [Drbd](https://github.com/LINBIT/drbd) [⭐️](https://github.com/LINBIT/drbd/stargazers) 735 [🚀](https://github.com/LINBIT/drbd/network/members) 122 [💥](https://github.com/LINBIT/drbd/issues) 70 🪪  GNU General Public License v2.0
+### 350 - [Drbd](https://github.com/LINBIT/drbd) [⭐️](https://github.com/LINBIT/drbd/stargazers) 737 [🚀](https://github.com/LINBIT/drbd/network/members) 122 [💥](https://github.com/LINBIT/drbd/issues) 74 🪪  GNU General Public License v2.0
 *LINBIT DRBD kernel module*
 
 ### 351 - [Finala](https://github.com/similarweb/finala) [⭐️](https://github.com/similarweb/finala/stargazers) 732 [🚀](https://github.com/similarweb/finala/network/members) 60 [💥](https://github.com/similarweb/finala/issues) 39 🪪  Other
 *Finala is an open-source resource cloud scanner that analyzes, discloses, presents and notifies about wasteful and unused resources.*
 
-### 352 - [Telescope](https://github.com/iamtelescope/telescope) [⭐️](https://github.com/iamtelescope/telescope/stargazers) 724 [🚀](https://github.com/iamtelescope/telescope/network/members) 31 [💥](https://github.com/iamtelescope/telescope/issues) 8 🪪  MIT License
+### 352 - [Telescope](https://github.com/iamtelescope/telescope) [⭐️](https://github.com/iamtelescope/telescope/stargazers) 725 [🚀](https://github.com/iamtelescope/telescope/network/members) 31 [💥](https://github.com/iamtelescope/telescope/issues) 8 🪪  MIT License
 *Open-source log explorer for ClickHouse, StarRocks, Kubernetes and Docker. One way in for people, scripts and AI agents, with roles, query guardrails and an audit log.*
 
 ### 353 - [Peanut](https://github.com/Clivern/Peanut) [⭐️](https://github.com/Clivern/Peanut/stargazers) 722 [🚀](https://github.com/Clivern/Peanut/network/members) 28 [💥](https://github.com/Clivern/Peanut/issues) 26 🪪  MIT License
@@ -1090,10 +1090,10 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 357 - [Kubectl-graph](https://github.com/steveteuber/kubectl-graph) [⭐️](https://github.com/steveteuber/kubectl-graph/stargazers) 698 [🚀](https://github.com/steveteuber/kubectl-graph/network/members) 33 [💥](https://github.com/steveteuber/kubectl-graph/issues) 3 🪪  Apache License 2.0
 *A kubectl plugin to visualize Kubernetes resources and relationships.*
 
-### 358 - [Sympozium](https://github.com/sympozium-ai/sympozium) [⭐️](https://github.com/sympozium-ai/sympozium/stargazers) 688 [🚀](https://github.com/sympozium-ai/sympozium/network/members) 89 [💥](https://github.com/sympozium-ai/sympozium/issues) 27 🪪  MIT License
+### 358 - [Sympozium](https://github.com/sympozium-ai/sympozium) [⭐️](https://github.com/sympozium-ai/sympozium/stargazers) 688 [🚀](https://github.com/sympozium-ai/sympozium/network/members) 89 [💥](https://github.com/sympozium-ai/sympozium/issues) 26 🪪  MIT License
 *The Coordination Layer for Multi-Agent AI*
 
-### 359 - [Kubecost](https://github.com/kubecost/kubecost) [⭐️](https://github.com/kubecost/kubecost/stargazers) 682 [🚀](https://github.com/kubecost/kubecost/network/members) 433 [💥](https://github.com/kubecost/kubecost/issues) 33 🪪  Apache License 2.0
+### 359 - [Kubecost](https://github.com/kubecost/kubecost) [⭐️](https://github.com/kubecost/kubecost/stargazers) 682 [🚀](https://github.com/kubecost/kubecost/network/members) 432 [💥](https://github.com/kubecost/kubecost/issues) 34 🪪  Apache License 2.0
 *Kubecost helm chart*
 
 ### 360 - [Jet-pilot](https://github.com/unxsist/jet-pilot) [⭐️](https://github.com/unxsist/jet-pilot/stargazers) 675 [🚀](https://github.com/unxsist/jet-pilot/network/members) 32 [💥](https://github.com/unxsist/jet-pilot/issues) 1 🪪  MIT License
@@ -1117,28 +1117,28 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 366 - [Kubectl-explore](https://github.com/keisku/kubectl-explore) [⭐️](https://github.com/keisku/kubectl-explore/stargazers) 610 [🚀](https://github.com/keisku/kubectl-explore/network/members) 19 [💥](https://github.com/keisku/kubectl-explore/issues) 1 🪪  MIT License
 *A better kubectl explain with the fuzzy finder*
 
-### 367 - [Lagoon](https://github.com/uselagoon/lagoon) [⭐️](https://github.com/uselagoon/lagoon/stargazers) 604 [🚀](https://github.com/uselagoon/lagoon/network/members) 158 [💥](https://github.com/uselagoon/lagoon/issues) 218 🪪  Apache License 2.0
+### 367 - [Lagoon](https://github.com/uselagoon/lagoon) [⭐️](https://github.com/uselagoon/lagoon/stargazers) 604 [🚀](https://github.com/uselagoon/lagoon/network/members) 158 [💥](https://github.com/uselagoon/lagoon/issues) 220 🪪  Apache License 2.0
 *Lagoon, the developer-focused application delivery platform*
 
 ### 368 - [Clusterlint](https://github.com/digitalocean/clusterlint) [⭐️](https://github.com/digitalocean/clusterlint/stargazers) 600 [🚀](https://github.com/digitalocean/clusterlint/network/members) 48 [💥](https://github.com/digitalocean/clusterlint/issues) 13 🪪  Apache License 2.0
 *A best practices checker for Kubernetes clusters. 🤠*
 
-### 369 - [Troubleshoot](https://github.com/replicatedhq/troubleshoot) [⭐️](https://github.com/replicatedhq/troubleshoot/stargazers) 590 [🚀](https://github.com/replicatedhq/troubleshoot/network/members) 121 [💥](https://github.com/replicatedhq/troubleshoot/issues) 48 🪪  Apache License 2.0
+### 369 - [Troubleshoot](https://github.com/replicatedhq/troubleshoot) [⭐️](https://github.com/replicatedhq/troubleshoot/stargazers) 590 [🚀](https://github.com/replicatedhq/troubleshoot/network/members) 122 [💥](https://github.com/replicatedhq/troubleshoot/issues) 49 🪪  Apache License 2.0
 *Preflight Checks and Support Bundles Framework for Kubernetes Applications*
 
-### 370 - [Minimal](https://github.com/rtvkiz/minimal) [⭐️](https://github.com/rtvkiz/minimal/stargazers) 567 [🚀](https://github.com/rtvkiz/minimal/network/members) 23 [💥](https://github.com/rtvkiz/minimal/issues) 4 🪪  Other
+### 370 - [Minimal](https://github.com/rtvkiz/minimal) [⭐️](https://github.com/rtvkiz/minimal/stargazers) 567 [🚀](https://github.com/rtvkiz/minimal/network/members) 23 [💥](https://github.com/rtvkiz/minimal/issues) 5 🪪  Other
 *Minimal CVE Hardened container image collection*
 
 ### 371 - [NexClipper](https://github.com/NexClipper/NexClipper) [⭐️](https://github.com/NexClipper/NexClipper/stargazers) 561 [🚀](https://github.com/NexClipper/NexClipper/network/members) 71 [💥](https://github.com/NexClipper/NexClipper/issues) 8 🪪  Apache License 2.0
 *Metrics Pipeline for interoperability and Enterprise Prometheus*
 
-### 372 - [Hypershift](https://github.com/openshift/hypershift) [⭐️](https://github.com/openshift/hypershift/stargazers) 556 [🚀](https://github.com/openshift/hypershift/network/members) 613 [💥](https://github.com/openshift/hypershift/issues) 351 🪪  Apache License 2.0
+### 372 - [Hypershift](https://github.com/openshift/hypershift) [⭐️](https://github.com/openshift/hypershift/stargazers) 556 [🚀](https://github.com/openshift/hypershift/network/members) 612 [💥](https://github.com/openshift/hypershift/issues) 351 🪪  Apache License 2.0
 *Hyperscale OpenShift - clusters with hosted control planes*
 
 ### 373 - [Image-builder](https://github.com/kubernetes-sigs/image-builder) [⭐️](https://github.com/kubernetes-sigs/image-builder/stargazers) 554 [🚀](https://github.com/kubernetes-sigs/image-builder/network/members) 514 [💥](https://github.com/kubernetes-sigs/image-builder/issues) 53 🪪  Apache License 2.0
 *Tools for building Kubernetes disk images*
 
-### 374 - [Kubean](https://github.com/kubean-io/kubean) [⭐️](https://github.com/kubean-io/kubean/stargazers) 539 [🚀](https://github.com/kubean-io/kubean/network/members) 56 [💥](https://github.com/kubean-io/kubean/issues) 9 🪪  Apache License 2.0
+### 374 - [Kubean](https://github.com/kubean-io/kubean) [⭐️](https://github.com/kubean-io/kubean/stargazers) 539 [🚀](https://github.com/kubean-io/kubean/network/members) 57 [💥](https://github.com/kubean-io/kubean/issues) 9 🪪  Apache License 2.0
 *:seedling: Product ready cluster lifecycle management toolchains based on kubespray and other cluster LCM engine.*
 
 ### 375 - [Piraeus](https://github.com/piraeusdatastore/piraeus) [⭐️](https://github.com/piraeusdatastore/piraeus/stargazers) 530 [🚀](https://github.com/piraeusdatastore/piraeus/network/members) 61 [💥](https://github.com/piraeusdatastore/piraeus/issues) 16 🪪  Apache License 2.0
@@ -1168,7 +1168,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 383 - [Sidero](https://github.com/siderolabs/sidero) [⭐️](https://github.com/siderolabs/sidero/stargazers) 479 [🚀](https://github.com/siderolabs/sidero/network/members) 71 [💥](https://github.com/siderolabs/sidero/issues) 35 🪪  Mozilla Public License 2.0
 *Sidero Metal is a bare metal provisioning system with support for Kubernetes Cluster API.*
 
-### 384 - [Spinifex](https://github.com/mulgadc/spinifex) [⭐️](https://github.com/mulgadc/spinifex/stargazers) 474 [🚀](https://github.com/mulgadc/spinifex/network/members) 30 [💥](https://github.com/mulgadc/spinifex/issues) 29 🪪  GNU Affero General Public License v3.0
+### 384 - [Spinifex](https://github.com/mulgadc/spinifex) [⭐️](https://github.com/mulgadc/spinifex/stargazers) 474 [🚀](https://github.com/mulgadc/spinifex/network/members) 30 [💥](https://github.com/mulgadc/spinifex/issues) 31 🪪  GNU Affero General Public License v3.0
 *Open-source, AWS-compatible cloud for bare-metal, edge and on-premise. Run existing AWS CLI, SDK and Terraform workflows against EC2, EBS, S3, VPC, IAM, EKS and RDS on your own servers.*
 
 ### 385 - [Kubeorbit](https://github.com/teamcode-inc/kubeorbit) [⭐️](https://github.com/teamcode-inc/kubeorbit/stargazers) 450 [🚀](https://github.com/teamcode-inc/kubeorbit/network/members) 56 [💥](https://github.com/teamcode-inc/kubeorbit/issues) 3 🪪  Apache License 2.0
@@ -1204,7 +1204,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 395 - [Helmper](https://github.com/ChristofferNissen/helmper) [⭐️](https://github.com/ChristofferNissen/helmper/stargazers) 429 [🚀](https://github.com/ChristofferNissen/helmper/network/members) 24 [💥](https://github.com/ChristofferNissen/helmper/issues) 33 🪪  Apache License 2.0
 *Import Helm Charts to OCI registries, optionally with vulnerability patching*
 
-### 396 - [Yh](https://github.com/andreazorzetto/yh) [⭐️](https://github.com/andreazorzetto/yh/stargazers) 426 [🚀](https://github.com/andreazorzetto/yh/network/members) 27 [💥](https://github.com/andreazorzetto/yh/issues) 9 🪪  Apache License 2.0
+### 396 - [Yh](https://github.com/andreazorzetto/yh) [⭐️](https://github.com/andreazorzetto/yh/stargazers) 426 [🚀](https://github.com/andreazorzetto/yh/network/members) 28 [💥](https://github.com/andreazorzetto/yh/issues) 10 🪪  Apache License 2.0
 *YAML syntax highlighter to bring colours to kubectl output*
 
 ### 397 - [Helm-monitor](https://github.com/ContainerSolutions/helm-monitor) [⭐️](https://github.com/ContainerSolutions/helm-monitor/stargazers) 418 [🚀](https://github.com/ContainerSolutions/helm-monitor/network/members) 60 [💥](https://github.com/ContainerSolutions/helm-monitor/issues) 13 🪪  MIT License
@@ -1213,7 +1213,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 398 - [Mkit](https://github.com/darkbitio/mkit) [⭐️](https://github.com/darkbitio/mkit/stargazers) 395 [🚀](https://github.com/darkbitio/mkit/network/members) 25 [💥](https://github.com/darkbitio/mkit/issues) 1 🪪  MIT License 💀 Archived
 *MKIT is a Managed Kubernetes Inspection Tool that validates several common security-related configuration settings of managed Kubernetes cluster objects and the workloads/resources running inside the cluster.*
 
-### 399 - [Metalk8s](https://github.com/scality/metalk8s) [⭐️](https://github.com/scality/metalk8s/stargazers) 395 [🚀](https://github.com/scality/metalk8s/network/members) 47 [💥](https://github.com/scality/metalk8s/issues) 510 🪪  Apache License 2.0
+### 399 - [Metalk8s](https://github.com/scality/metalk8s) [⭐️](https://github.com/scality/metalk8s/stargazers) 395 [🚀](https://github.com/scality/metalk8s/network/members) 47 [💥](https://github.com/scality/metalk8s/issues) 511 🪪  Apache License 2.0
 *An opinionated Kubernetes distribution with a focus on long-term on-prem deployments*
 
 ### 400 - [Docker-registry.helm](https://github.com/twuni/docker-registry.helm) [⭐️](https://github.com/twuni/docker-registry.helm/stargazers) 388 [🚀](https://github.com/twuni/docker-registry.helm/network/members) 169 [💥](https://github.com/twuni/docker-registry.helm/issues) 67 🪪  Apache License 2.0
@@ -1234,7 +1234,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 405 - [Kubectl-slice](https://github.com/patrickdappollonio/kubectl-slice) [⭐️](https://github.com/patrickdappollonio/kubectl-slice/stargazers) 370 [🚀](https://github.com/patrickdappollonio/kubectl-slice/network/members) 26 [💥](https://github.com/patrickdappollonio/kubectl-slice/issues) 9 🪪  MIT License
 *Split multiple Kubernetes files into smaller files with ease. Split multi-YAML files into individual files.*
 
-### 406 - [Lvm-localpv](https://github.com/openebs/lvm-localpv) [⭐️](https://github.com/openebs/lvm-localpv/stargazers) 364 [🚀](https://github.com/openebs/lvm-localpv/network/members) 142 [💥](https://github.com/openebs/lvm-localpv/issues) 28 🪪  Apache License 2.0
+### 406 - [Lvm-localpv](https://github.com/openebs/lvm-localpv) [⭐️](https://github.com/openebs/lvm-localpv/stargazers) 364 [🚀](https://github.com/openebs/lvm-localpv/network/members) 142 [💥](https://github.com/openebs/lvm-localpv/issues) 27 🪪  Apache License 2.0
 *Dynamically provision Stateful Persistent Node-Local Volumes & Filesystems for Kubernetes that is integrated with a backend LVM2 data storage stack.*
 
 ### 407 - [Kubefarm](https://github.com/aenix-io/kubefarm) [⭐️](https://github.com/aenix-io/kubefarm/stargazers) 350 [🚀](https://github.com/aenix-io/kubefarm/network/members) 27 [💥](https://github.com/aenix-io/kubefarm/issues) 4 🪪  Apache License 2.0
@@ -1255,7 +1255,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 412 - [Murre](https://github.com/groundcover-com/murre) [⭐️](https://github.com/groundcover-com/murre/stargazers) 320 [🚀](https://github.com/groundcover-com/murre/network/members) 19 [💥](https://github.com/groundcover-com/murre/issues) 15 🪪  Apache License 2.0
 *Murre is an on-demand, scaleable source of container resource metrics for K8s.*
 
-### 413 - [Kube-fluentd-operator](https://github.com/vmware-archive/kube-fluentd-operator) [⭐️](https://github.com/vmware-archive/kube-fluentd-operator/stargazers) 319 [🚀](https://github.com/vmware-archive/kube-fluentd-operator/network/members) 102 [💥](https://github.com/vmware-archive/kube-fluentd-operator/issues) 58 🪪  Other 💀 Officially archived
+### 413 - [Kube-fluentd-operator](https://github.com/vmware-archive/kube-fluentd-operator) [⭐️](https://github.com/vmware-archive/kube-fluentd-operator/stargazers) 319 [🚀](https://github.com/vmware-archive/kube-fluentd-operator/network/members) 101 [💥](https://github.com/vmware-archive/kube-fluentd-operator/issues) 58 🪪  Other 💀 Officially archived
 *Auto-configuration of Fluentd daemon-set based on Kubernetes metadata*
 
 ### 414 - [Intents-operator](https://github.com/otterize/intents-operator) [⭐️](https://github.com/otterize/intents-operator/stargazers) 312 [🚀](https://github.com/otterize/intents-operator/network/members) 18 [💥](https://github.com/otterize/intents-operator/issues) 8 🪪  Apache License 2.0
@@ -1294,7 +1294,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 425 - [Cluster-turndown](https://github.com/kubecost/cluster-turndown) [⭐️](https://github.com/kubecost/cluster-turndown/stargazers) 286 [🚀](https://github.com/kubecost/cluster-turndown/network/members) 27 [💥](https://github.com/kubecost/cluster-turndown/issues) 24 🪪  Apache License 2.0
 *Automated turndown of Kubernetes clusters on specific schedules.*
 
-### 426 - [Gitops-playground](https://github.com/cloudogu/gitops-playground) [⭐️](https://github.com/cloudogu/gitops-playground/stargazers) 266 [🚀](https://github.com/cloudogu/gitops-playground/network/members) 55 [💥](https://github.com/cloudogu/gitops-playground/issues) 7 🪪  GNU Affero General Public License v3.0
+### 426 - [Gitops-playground](https://github.com/cloudogu/gitops-playground) [⭐️](https://github.com/cloudogu/gitops-playground/stargazers) 266 [🚀](https://github.com/cloudogu/gitops-playground/network/members) 55 [💥](https://github.com/cloudogu/gitops-playground/issues) 6 🪪  GNU Affero General Public License v3.0
 *Creates a complete GitOps-based operational stack / IDP on your Kubernetes clusters*
 
 ### 427 - [Tk8](https://github.com/kubernauts/tk8) [⭐️](https://github.com/kubernauts/tk8/stargazers) 262 [🚀](https://github.com/kubernauts/tk8/network/members) 47 [💥](https://github.com/kubernauts/tk8/issues) 6 🪪  Apache License 2.0
@@ -1324,7 +1324,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 435 - [Kube-s3](https://github.com/freegroup/kube-s3) [⭐️](https://github.com/freegroup/kube-s3/stargazers) 220 [🚀](https://github.com/freegroup/kube-s3/network/members) 68 [💥](https://github.com/freegroup/kube-s3/issues) 8 🪪  MIT License
 *Kubernetes pods used shared S3 storage*
 
-### 436 - [Cli](https://github.com/depot/cli) [⭐️](https://github.com/depot/cli/stargazers) 218 [🚀](https://github.com/depot/cli/network/members) 24 [💥](https://github.com/depot/cli/issues) 25 🪪  MIT License
+### 436 - [Cli](https://github.com/depot/cli) [⭐️](https://github.com/depot/cli/stargazers) 218 [🚀](https://github.com/depot/cli/network/members) 25 [💥](https://github.com/depot/cli/issues) 26 🪪  MIT License
 *🖥️ Depot CLI, build your Docker images in the cloud*
 
 ### 437 - [K8spin-operator](https://github.com/k8spin/k8spin-operator) [⭐️](https://github.com/k8spin/k8spin-operator/stargazers) 217 [🚀](https://github.com/k8spin/k8spin-operator/network/members) 16 [💥](https://github.com/k8spin/k8spin-operator/issues) 13 🪪  GNU General Public License v3.0
@@ -1333,7 +1333,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 438 - [Defsec](https://github.com/aquasecurity/defsec) [⭐️](https://github.com/aquasecurity/defsec/stargazers) 214 [🚀](https://github.com/aquasecurity/defsec/network/members) 107 [💥](https://github.com/aquasecurity/defsec/issues) 57 🪪  MIT License
 *Trivy's misconfiguration scanning engine*
 
-### 439 - [Klustr](https://github.com/SametKUM/klustr) [⭐️](https://github.com/SametKUM/klustr/stargazers) 210 [🚀](https://github.com/SametKUM/klustr/network/members) 17 [💥](https://github.com/SametKUM/klustr/issues) 3 🪪  Apache License 2.0
+### 439 - [Klustr](https://github.com/SametKUM/klustr) [⭐️](https://github.com/SametKUM/klustr/stargazers) 211 [🚀](https://github.com/SametKUM/klustr/network/members) 17 [💥](https://github.com/SametKUM/klustr/issues) 3 🪪  Apache License 2.0
 *A fast, native Kubernetes desktop client for multi-cluster management, troubleshooting, and GitOps workflows. Open source under Apache 2.0.*
 
 ### 440 - [Hikaru](https://github.com/haxsaw/hikaru) [⭐️](https://github.com/haxsaw/hikaru/stargazers) 209 [🚀](https://github.com/haxsaw/hikaru/network/members) 18 [💥](https://github.com/haxsaw/hikaru/issues) 8 🪪  MIT License
@@ -1348,7 +1348,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 443 - [Katafygio](https://github.com/bpineau/katafygio) [⭐️](https://github.com/bpineau/katafygio/stargazers) 202 [🚀](https://github.com/bpineau/katafygio/network/members) 25 [💥](https://github.com/bpineau/katafygio/issues) 7 🪪  MIT License
 *Dump, or continuously backup Kubernetes objets as yaml files in git*
 
-### 444 - [Snowopslabs](https://github.com/snowops-oss/snowopslabs) [⭐️](https://github.com/snowops-oss/snowopslabs/stargazers) 194 [🚀](https://github.com/snowops-oss/snowopslabs/network/members) 35 [💥](https://github.com/snowops-oss/snowopslabs/issues) 48 🪪  Apache License 2.0
+### 444 - [Snowopslabs](https://github.com/snowops-oss/snowopslabs) [⭐️](https://github.com/snowops-oss/snowopslabs/stargazers) 195 [🚀](https://github.com/snowops-oss/snowopslabs/network/members) 35 [💥](https://github.com/snowops-oss/snowopslabs/issues) 47 🪪  Apache License 2.0
 *Learn platform engineering by breaking and fixing real Kubernetes clusters.*
 
 ### 445 - [Kubeflex](https://github.com/kubestellar/kubeflex) [⭐️](https://github.com/kubestellar/kubeflex/stargazers) 191 [🚀](https://github.com/kubestellar/kubeflex/network/members) 68 [💥](https://github.com/kubestellar/kubeflex/issues) 56 🪪  Apache License 2.0
@@ -1387,7 +1387,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 456 - [Kubeman](https://github.com/walmartlabs/kubeman) [⭐️](https://github.com/walmartlabs/kubeman/stargazers) 165 [🚀](https://github.com/walmartlabs/kubeman/network/members) 24 [💥](https://github.com/walmartlabs/kubeman/issues) 5 🪪  Other
 *The Hero that Kubernetes deserves*
 
-### 457 - [Console](https://github.com/kubestellar/console) [⭐️](https://github.com/kubestellar/console/stargazers) 164 [🚀](https://github.com/kubestellar/console/network/members) 158 [💥](https://github.com/kubestellar/console/issues) 41 🪪  Apache License 2.0
+### 457 - [Console](https://github.com/kubestellar/console) [⭐️](https://github.com/kubestellar/console/stargazers) 164 [🚀](https://github.com/kubestellar/console/network/members) 158 [💥](https://github.com/kubestellar/console/issues) 35 🪪  Apache License 2.0
 *World's first fully integrated and fully Automated Kubernetes management and orchestration solution*
 
 ### 458 - [Terraform-hcloud-k3s](https://github.com/identiops/terraform-hcloud-k3s) [⭐️](https://github.com/identiops/terraform-hcloud-k3s/stargazers) 159 [🚀](https://github.com/identiops/terraform-hcloud-k3s/network/members) 18 [💥](https://github.com/identiops/terraform-hcloud-k3s/issues) 4 🪪  MIT License
@@ -1444,10 +1444,10 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 475 - [Kubectl-find](https://github.com/alikhil/kubectl-find) [⭐️](https://github.com/alikhil/kubectl-find/stargazers) 109 [🚀](https://github.com/alikhil/kubectl-find/network/members) 0 [💥](https://github.com/alikhil/kubectl-find/issues) 0 🪪  Apache License 2.0
 *Missing kubectl UNIX-find-like plugin to find resources and perform action on them*
 
-### 476 - [Rosa](https://github.com/openshift/rosa) [⭐️](https://github.com/openshift/rosa/stargazers) 105 [🚀](https://github.com/openshift/rosa/network/members) 267 [💥](https://github.com/openshift/rosa/issues) 28 🪪  Apache License 2.0
+### 476 - [Rosa](https://github.com/openshift/rosa) [⭐️](https://github.com/openshift/rosa/stargazers) 105 [🚀](https://github.com/openshift/rosa/network/members) 267 [💥](https://github.com/openshift/rosa/issues) 27 🪪  Apache License 2.0
 *No description in repo.*
 
-### 477 - [Solidping](https://github.com/solidping/solidping) [⭐️](https://github.com/solidping/solidping/stargazers) 103 [🚀](https://github.com/solidping/solidping/network/members) 8 [💥](https://github.com/solidping/solidping/issues) 12 🪪  GNU Affero General Public License v3.0
+### 477 - [Solidping](https://github.com/solidping/solidping) [⭐️](https://github.com/solidping/solidping/stargazers) 105 [🚀](https://github.com/solidping/solidping/network/members) 8 [💥](https://github.com/solidping/solidping/issues) 14 🪪  GNU Affero General Public License v3.0
 *The next step after Uptime Kuma: a REST API, checks from several locations, PostgreSQL, SSO, and an importer that brings your monitors over in one command. Self-hostable, 47 check types, in a single Go binary.*
 
 ### 478 - [Yakiapp](https://github.com/vivekagate/yakiapp) [⭐️](https://github.com/vivekagate/yakiapp/stargazers) 102 [🚀](https://github.com/vivekagate/yakiapp/network/members) 4 [💥](https://github.com/vivekagate/yakiapp/issues) 5 🪪  MIT License
@@ -1573,7 +1573,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 518 - [Devops-cli](https://github.com/sharadregoti/devops-cli) [⭐️](https://github.com/sharadregoti/devops-cli/stargazers) 25 [🚀](https://github.com/sharadregoti/devops-cli/network/members) 1 [💥](https://github.com/sharadregoti/devops-cli/issues) 3 🪪  MIT License
 *A Terminal/Web UI to interact with devops tools & services, intended for devops/platform engineers.*
 
-### 519 - [Groot](https://github.com/hrodrig/groot) [⭐️](https://github.com/hrodrig/groot/stargazers) 23 [🚀](https://github.com/hrodrig/groot/network/members) 0 [💥](https://github.com/hrodrig/groot/issues) 14 🪪  MIT License
+### 519 - [Groot](https://github.com/hrodrig/groot) [⭐️](https://github.com/hrodrig/groot/stargazers) 23 [🚀](https://github.com/hrodrig/groot/network/members) 0 [💥](https://github.com/hrodrig/groot/issues) 16 🪪  MIT License
 *GROOT — Kubernetes cluster diagnostics CLI Collect nodes, events, pod logs, describes and more with one command. Fast, parallel, configurable, and outputs a clean .tar.gz archive. Perfect for incident response and troubleshooting.*
 
 ### 520 - [Keycloak-ext-operator](https://github.com/reddec/keycloak-ext-operator) [⭐️](https://github.com/reddec/keycloak-ext-operator/stargazers) 22 [🚀](https://github.com/reddec/keycloak-ext-operator/network/members) 2 [💥](https://github.com/reddec/keycloak-ext-operator/issues) 0 🪪  Apache License 2.0
@@ -1600,7 +1600,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 527 - [Kubelogs](https://github.com/eduardobaitello/kubelogs) [⭐️](https://github.com/eduardobaitello/kubelogs/stargazers) 17 [🚀](https://github.com/eduardobaitello/kubelogs/network/members) 1 [💥](https://github.com/eduardobaitello/kubelogs/issues) 0 🪪  MIT License
 *Interactively dump logs from multiple Kubernetes containers.*
 
-### 528 - [Cnmsql](https://github.com/cnmsql/cnmsql) [⭐️](https://github.com/cnmsql/cnmsql/stargazers) 17 [🚀](https://github.com/cnmsql/cnmsql/network/members) 0 [💥](https://github.com/cnmsql/cnmsql/issues) 16 🪪  Apache License 2.0
+### 528 - [Cnmsql](https://github.com/cnmsql/cnmsql) [⭐️](https://github.com/cnmsql/cnmsql/stargazers) 17 [🚀](https://github.com/cnmsql/cnmsql/network/members) 0 [💥](https://github.com/cnmsql/cnmsql/issues) 15 🪪  Apache License 2.0
 *CNMSQL - CloudNative for MySQL Operator - Seamlessly manage MySQL clusters on top of Kubernetes*
 
 ### 529 - [Kubei](https://github.com/yuyicai/kubei) [⭐️](https://github.com/yuyicai/kubei/stargazers) 16 [🚀](https://github.com/yuyicai/kubei/network/members) 13 [💥](https://github.com/yuyicai/kubei/issues) 3 🪪  Apache License 2.0
@@ -1633,7 +1633,7 @@ This list tracks the most popular open source tools in the Kubernetes and contai
 ### 538 - [Envmap](https://github.com/ammar-hassoun/envmap) [⭐️](https://github.com/ammar-hassoun/envmap/stargazers) 11 [🚀](https://github.com/ammar-hassoun/envmap/network/members) 2 [💥](https://github.com/ammar-hassoun/envmap/issues) 8 🪪  Apache License 2.0
 *Self-hosted DevOps control plane with an open-source PAM: Kubernetes, GitOps, certificates, pipelines, hypervisors and recorded SSH, RDP and VNC sessions. Helm or Docker Compose.*
 
-### 539 - [KubeNimbus](https://github.com/Shman4ik/kubeNimbus) [⭐️](https://github.com/Shman4ik/kubeNimbus/stargazers) 11 [🚀](https://github.com/Shman4ik/kubeNimbus/network/members) 2 [💥](https://github.com/Shman4ik/kubeNimbus/issues) 53 🪪  MIT License
+### 539 - [KubeNimbus](https://github.com/Shman4ik/kubeNimbus) [⭐️](https://github.com/Shman4ik/kubeNimbus/stargazers) 11 [🚀](https://github.com/Shman4ik/kubeNimbus/network/members) 2 [💥](https://github.com/Shman4ik/kubeNimbus/issues) 54 🪪  MIT License
 *A fast, open-source Kubernetes desktop client (.NET + Avalonia, NativeAOT)*
 
 ### 540 - [Kubelift-cli](https://github.com/polverio/kubelift-cli) [⭐️](https://github.com/polverio/kubelift-cli/stargazers) 9 [🚀](https://github.com/polverio/kubelift-cli/network/members) 1 [💥](https://github.com/polverio/kubelift-cli/issues) 1 🪪  Apache License 2.0
